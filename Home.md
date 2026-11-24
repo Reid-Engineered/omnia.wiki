@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/c8718adc9a0d03bbdf7eebbddcfc68dafd7e62c2/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/c8718adc9a0d03bbdf7eebbddcfc68dafd7e62c2/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/a6b6dc3ed575fd7efe5219cff115d84194c11deb/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/a6b6dc3ed575fd7efe5219cff115d84194c11deb/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -13,29 +13,29 @@ for how work runs.
 | Roadmap | % done | Done | Doing | To do | Blocked | Needs human | Current milestone |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [Canvas](Canvas-roadmap) | 76% | 35 | 0 | 10 | 0 | 1 | Milestone 4: selection and nets |
-| [Wiring](Wiring-roadmap) | 44% | 11 | 1 | 12 | 1 | 0 | Milestone W2: wires follow moved parts |
+| [Wiring](Wiring-roadmap) | 48% | 12 | 1 | 12 | 0 | 0 | Milestone W2: wires follow moved parts |
 | [Agent control](Agent-control-roadmap) | 34% | 9 | 0 | 17 | 0 | 0 | Milestone A1: headless read, preview, apply, undo |
 | [Application UI](Application-UI-roadmap) | 24% | 11 | 0 | 33 | 0 | 1 | Milestone U0: decisions and spikes |
 | [Simulation](Simulation-roadmap) | 8% | 2 | 0 | 21 | 0 | 0 | Milestone S0: plan, sign-off and spikes |
 | [Parts](Parts-roadmap) | 14% | 2 | 0 | 12 | 0 | 0 | Milestone P0: plan, decisions and spike |
 | [Circuit context](Circuit-context-roadmap) | 8% | 2 | 0 | 23 | 0 | 0 | Milestone C1: the engine |
-| **All** | **35%** | 72 | 1 | 128 | 1 | 2 | |
+| **All** | **35%** | 73 | 1 | 128 | 0 | 2 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
 
 ## Blocked
 
-- [W2.2](https://github.com/Reid-Engineered/omnia/blob/c8718adc9a0d03bbdf7eebbddcfc68dafd7e62c2/wiring-roadmap.md#w22-move-and-reorient-with-follow--blocked-wb3-fails-on-orion-median-p99-512-ms-vs-2-ms) Move and Reorient with follow · blocked (WB3 fails on Orion: median p99 51.2 ms vs 2 ms)
+None.
 
 ## Needs human
 
-- [T4.6](https://github.com/Reid-Engineered/omnia/blob/c8718adc9a0d03bbdf7eebbddcfc68dafd7e62c2/canvas-roadmap.md#t46-gate-milestone-4--needs-human) Gate: milestone 4 · needs-human
-- [U0.3](https://github.com/Reid-Engineered/omnia/blob/c8718adc9a0d03bbdf7eebbddcfc68dafd7e62c2/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
+- [T4.6](https://github.com/Reid-Engineered/omnia/blob/a6b6dc3ed575fd7efe5219cff115d84194c11deb/canvas-roadmap.md#t46-gate-milestone-4--needs-human) Gate: milestone 4 · needs-human
+- [U0.3](https://github.com/Reid-Engineered/omnia/blob/a6b6dc3ed575fd7efe5219cff115d84194c11deb/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
 
 ## In progress
 
-- [W3.5](https://github.com/Reid-Engineered/omnia/blob/c8718adc9a0d03bbdf7eebbddcfc68dafd7e62c2/wiring-roadmap.md#w35-delete-with-wires--doing-doc-half-delete-with_wires-done-tool-half-waits-t53) Delete with wires · doing (doc half: Delete with_wires done; tool half waits T5.3)
+- [W3.5](https://github.com/Reid-Engineered/omnia/blob/a6b6dc3ed575fd7efe5219cff115d84194c11deb/wiring-roadmap.md#w35-delete-with-wires--doing-doc-half-delete-with_wires-done-tool-half-waits-t53) Delete with wires · doing (doc half: Delete with_wires done; tool half waits T5.3)
 
 ## Ready to start (6)
 
