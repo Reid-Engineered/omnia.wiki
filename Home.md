@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/a022e6a8f33a39c7f01390965ae7fc8b66ae314e/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/a022e6a8f33a39c7f01390965ae7fc8b66ae314e/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/c79732acdb8f01a216e876eef10edfe2f596ec0a/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/c79732acdb8f01a216e876eef10edfe2f596ec0a/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -14,12 +14,12 @@ for how work runs.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [Canvas](Canvas-roadmap) | 82% | 39 | 0 | 7 | 0 | 1 | Milestone 5: editing |
 | [Wiring](Wiring-roadmap) | 48% | 12 | 1 | 12 | 0 | 0 | Milestone W2: wires follow moved parts |
-| [Agent control](Agent-control-roadmap) | 38% | 10 | 0 | 16 | 0 | 0 | Milestone A1: headless read, preview, apply, undo |
+| [Agent control](Agent-control-roadmap) | 42% | 11 | 0 | 15 | 0 | 0 | Milestone A1: headless read, preview, apply, undo |
 | [Application UI](Application-UI-roadmap) | 24% | 11 | 0 | 33 | 0 | 1 | Milestone U0: decisions and spikes |
-| [Simulation](Simulation-roadmap) | 8% | 2 | 0 | 21 | 0 | 0 | Milestone S0: plan, sign-off and spikes |
+| [Simulation](Simulation-roadmap) | 8% | 2 | 0 | 20 | 0 | 1 | Milestone S0: plan, sign-off and spikes |
 | [Parts](Parts-roadmap) | 14% | 2 | 0 | 12 | 0 | 0 | Milestone P0: plan, decisions and spike |
 | [Circuit context](Circuit-context-roadmap) | 12% | 3 | 0 | 22 | 0 | 0 | Milestone C1: the engine |
-| **All** | **38%** | 79 | 1 | 123 | 0 | 2 | |
+| **All** | **39%** | 80 | 1 | 121 | 0 | 3 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -30,14 +30,15 @@ None.
 
 ## Needs human
 
-- [T5.4](https://github.com/Reid-Engineered/omnia/blob/a022e6a8f33a39c7f01390965ae7fc8b66ae314e/canvas-roadmap.md#t54-gate-milestone-5--needs-human) Gate: milestone 5 · needs-human
-- [U0.3](https://github.com/Reid-Engineered/omnia/blob/a022e6a8f33a39c7f01390965ae7fc8b66ae314e/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
+- [T5.4](https://github.com/Reid-Engineered/omnia/blob/c79732acdb8f01a216e876eef10edfe2f596ec0a/canvas-roadmap.md#t54-gate-milestone-5--needs-human) Gate: milestone 5 · needs-human
+- [U0.3](https://github.com/Reid-Engineered/omnia/blob/c79732acdb8f01a216e876eef10edfe2f596ec0a/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/c79732acdb8f01a216e876eef10edfe2f596ec0a/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
 
 ## In progress
 
-- [W3.5](https://github.com/Reid-Engineered/omnia/blob/a022e6a8f33a39c7f01390965ae7fc8b66ae314e/wiring-roadmap.md#w35-delete-with-wires--doing-doc-half-delete-with_wires-done-tool-half-waits-t53) Delete with wires · doing (doc half: Delete with_wires done; tool half waits T5.3)
+- [W3.5](https://github.com/Reid-Engineered/omnia/blob/c79732acdb8f01a216e876eef10edfe2f596ec0a/wiring-roadmap.md#w35-delete-with-wires--doing-doc-half-delete-with_wires-done-tool-half-waits-t53) Delete with wires · doing (doc half: Delete with_wires done; tool half waits T5.3)
 
-## Ready to start (6)
+## Ready to start (5)
 
 See [Ready to start](Ready-to-start).
 
@@ -46,12 +47,12 @@ See [Ready to start](Ready-to-start).
 - **2026-11-25** (Canvas) T5.4  needs-human  First Orion remote campaign on `343a331` (`owner-run.sh --remote`, owner-approved) aborted `incomplete` (gate exit 2) on `s100/1k-drag-part-1` ( …
 - **2026-11-25** (Canvas) T5.4 needs-human — implemented `--script drag-part` (native and `--headless`) in `crates/omnia-bench/src/drag_part.rs` (wired in `driver.rs`, `harness.rs`, `lib.rs`, `main.rs`, `scripts.rs`; public …
 - **2026-11-25** (Canvas) T5.3 done — implemented place, move, rotate, mirror, delete and overlay ghosts (D7, K2, INV4, INV5, INV6, INV7, INV11, B10, WD3, WD10, parts-plan §14, ui-plan §14). `tool/place.rs`: `PlaceRequest`, …
+- **2026-11-25** (Agent control) A1.9 review fixes — addressed all PR #134 independent review findings (Opus 5.5): downgraded the 5 reserved/unreturned error codes (`unsupported_in_mode`, `protocol_version_unsupported`, …
+- **2026-11-25** (Agent control) A1.9 done — wrote `docs/agent/omnia-agent.md`, `docs/agent/evidence.md`, and `docs/agent/CHANGES.md` (mcp-plan.md section 13, AK7, AINV11), plus automated drift-detection integration tests in …
 - **2026-11-25** (Agent control) A1.8 review fixes — addressed all PR #129 independent review findings: validate opening stateless requests (`_meta` structure, non-handshake method, known stateless method) before locking …
 - **2026-11-25** (Agent control) A1.8 done — new `crates/omnia-cli/src/mcp.rs` (wired into `crates/omnia-cli/src/main.rs` as `omnia mcp [--root DIR]...`) and 6 exact transcript fixture pairs under …
+- **2026-11-25** (Simulation) S0.4 review polish — SS2 uses a shared pair ring (SK6 capacity, D8 per-channel wording) and frame-counted SK8 cadence. S3.3 should use per-channel rings or update the plans if it adopts the shared …
+- **2026-11-25** (Simulation) S0.4 SS2 needs-human — Windows diagnostics: median run p99 0.840 ms at 30 Hz and 0.814 ms at 60 Hz, zero sheet paints, warm Omnia allocations, dropped pairs or missed refreshes. Orion pending (SB5, …
 - **2026-11-25** (Circuit context) C1.2 review fixes — addressed all PR #128 independent review findings: replaced internal `FxHashMap` fields with a non-iterable `LookupMap` (`rustc_hash::FxHasher`, no `IntoIterator` or iterator …
-- **2026-11-25** (Circuit context) C1.2 done — added GPUI-free crate `crates/omnia-circuit/` (`Cargo.toml`, `clippy.toml`, `src/lib.rs`, `src/intern.rs`, `src/keys.rs`, `src/graph.rs`, `tests/graph.rs`, `tests/invariants.rs`) and …
-- **2026-11-24** (Canvas) T5.5 done — added `Isometry::Transform { delta, pivot, by }` in `follow.rs` and `Command::Transform { items, delta, pivot, by, follow }` in `command.rs` (D2, INV4, INV10, WD3, WINV1-WINV4). …
-- **2026-11-24** (Canvas) T5.2 done — `tool.rs`: a pure `ToolMachine` over `Tool { Select, Wire, Place, Label }` with the states idle, hovering, dragging, placing and wiring. In Select a left press on an item drags the …
-- **2026-11-24** (Canvas) T4.6 done — Orion reference campaign `pass` (frozen `gate.py`, exit 0) at clean main `d39778b`, binary `4b2e3cf…` (unchanged before/after), 06:17–06:54 UTC. The owner confirmed the physical …
 
 All entries: [Log](Log).
