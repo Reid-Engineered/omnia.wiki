@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/8579e6ad4636dbdd3031a5d952674720806d3c1a/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/8579e6ad4636dbdd3031a5d952674720806d3c1a/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -30,13 +30,13 @@ None.
 
 ## Needs human
 
-- [T5.4](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/canvas-roadmap.md#t54-gate-milestone-5--needs-human) Gate: milestone 5 · needs-human
-- [U0.3](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [T5.4](https://github.com/Reid-Engineered/omnia/blob/8579e6ad4636dbdd3031a5d952674720806d3c1a/canvas-roadmap.md#t54-gate-milestone-5--needs-human) Gate: milestone 5 · needs-human
+- [U0.3](https://github.com/Reid-Engineered/omnia/blob/8579e6ad4636dbdd3031a5d952674720806d3c1a/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/8579e6ad4636dbdd3031a5d952674720806d3c1a/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
 
 ## In progress
 
-- [W3.5](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/wiring-roadmap.md#w35-delete-with-wires--doing-doc-half-delete-with_wires-done-tool-half-waits-t53) Delete with wires · doing (doc half: Delete with_wires done; tool half waits T5.3)
+- [W3.5](https://github.com/Reid-Engineered/omnia/blob/8579e6ad4636dbdd3031a5d952674720806d3c1a/wiring-roadmap.md#w35-delete-with-wires--doing-doc-half-delete-with_wires-done-tool-half-waits-t53) Delete with wires · doing (doc half: Delete with_wires done; tool half waits T5.3)
 
 ## Ready to start (5)
 
@@ -44,6 +44,7 @@ See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
+- **2026-11-25** (Canvas) T5.4  needs-human  Full Orion remote campaign on `a022e6a` (`owner-run.sh --remote`, owner-approved, `22:10:50–22:54:24Z`, binary SHA-256 `598170c1…`, 160/160 runs) exited `1` (`fail`) on a single …
 - **2026-11-25** (Canvas) T5.4  needs-human  First Orion remote campaign on `343a331` (`owner-run.sh --remote`, owner-approved) aborted `incomplete` (gate exit 2) on `s100/1k-drag-part-1` ( …
 - **2026-11-25** (Canvas) T5.4 needs-human — implemented `--script drag-part` (native and `--headless`) in `crates/omnia-bench/src/drag_part.rs` (wired in `driver.rs`, `harness.rs`, `lib.rs`, `main.rs`, `scripts.rs`; public …
 - **2026-11-25** (Canvas) T5.3 done — implemented place, move, rotate, mirror, delete and overlay ghosts (D7, K2, INV4, INV5, INV6, INV7, INV11, B10, WD3, WD10, parts-plan §14, ui-plan §14). `tool/place.rs`: `PlaceRequest`, …
@@ -53,6 +54,5 @@ See [Ready to start](Ready-to-start).
 - **2026-11-25** (Agent control) A1.8 done — new `crates/omnia-cli/src/mcp.rs` (wired into `crates/omnia-cli/src/main.rs` as `omnia mcp [--root DIR]...`) and 6 exact transcript fixture pairs under …
 - **2026-11-25** (Simulation) S0.4 review polish — SS2 uses a shared pair ring (SK6 capacity, D8 per-channel wording) and frame-counted SK8 cadence. S3.3 should use per-channel rings or update the plans if it adopts the shared …
 - **2026-11-25** (Simulation) S0.4 SS2 needs-human — Windows diagnostics: median run p99 0.840 ms at 30 Hz and 0.814 ms at 60 Hz, zero sheet paints, warm Omnia allocations, dropped pairs or missed refreshes. Orion pending (SB5, …
-- **2026-11-25** (Parts) P0.3 done (third check of #133) — `run.ps1` no longer relies on `New-Item`, whose underlying directory create succeeds when the directory already exists. It now claims the run directory with an …
 
 All entries: [Log](Log).
