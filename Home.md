@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/ad10f58ba79140215219da19f2527021c528eaea/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/ad10f58ba79140215219da19f2527021c528eaea/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -30,13 +30,13 @@ None.
 
 ## Needs human
 
-- [T5.4](https://github.com/Reid-Engineered/omnia/blob/ad10f58ba79140215219da19f2527021c528eaea/canvas-roadmap.md#t54-gate-milestone-5--needs-human) Gate: milestone 5 · needs-human
-- [U0.3](https://github.com/Reid-Engineered/omnia/blob/ad10f58ba79140215219da19f2527021c528eaea/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/ad10f58ba79140215219da19f2527021c528eaea/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [T5.4](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/canvas-roadmap.md#t54-gate-milestone-5--needs-human) Gate: milestone 5 · needs-human
+- [U0.3](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
 
 ## In progress
 
-- [W3.5](https://github.com/Reid-Engineered/omnia/blob/ad10f58ba79140215219da19f2527021c528eaea/wiring-roadmap.md#w35-delete-with-wires--doing-doc-half-delete-with_wires-done-tool-half-waits-t53) Delete with wires · doing (doc half: Delete with_wires done; tool half waits T5.3)
+- [W3.5](https://github.com/Reid-Engineered/omnia/blob/6582a4a21097717800baef75268b90feea250d7c/wiring-roadmap.md#w35-delete-with-wires--doing-doc-half-delete-with_wires-done-tool-half-waits-t53) Delete with wires · doing (doc half: Delete with_wires done; tool half waits T5.3)
 
 ## Ready to start (5)
 
