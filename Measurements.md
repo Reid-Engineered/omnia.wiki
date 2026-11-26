@@ -5,44 +5,44 @@ Reports in `docs/measurements/`. Only the reference machine certifies a budget
 
 | Report | Title |
 | --- | --- |
-| [A1.1](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/A1.1.md) | A1.1: `Doc::fork` time and size on `10k` |
-| [INV10-regressions](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/INV10-regressions.md) | INV10 connectivity regressions (PR27 follow-up) |
-| [P0.3](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/P0.3.md) | P0.3 Spike PS1: SPICE extractor and `.olib` index timing |
-| [S0.3](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/S0.3.md) | S0.3 Spike SS1: `ngspice` worker isolation & BSD-3-Clause build |
-| [S0.4](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/S0.4.md) | S0.4 / SS2 Live oscilloscope ring-buffer overhead |
-| [T0.3](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T0.3.md) | T0.3 bench harness: measurements |
-| [T0.4-ref](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T0.4-ref.md) | T0.4 S1 re-run under a controlled protocol (Windows development machine) |
-| [T0.4](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T0.4.md) | T0.4 spike measurements |
-| [T0.5](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T0.5.md) | T0.5 Spike S7: real input log |
-| [T0.8](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T0.8.md) | T0.8 Linux reference machine bring-up |
-| [T1.6-debug](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T1.6-debug.md) | T1.6 missed-present investigation |
-| [T1.6](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T1.6.md) | T1.6 Gate: milestone 1 |
-| [T2.2](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T2.2.md) | T2.2 spatial index: measurements |
-| [T2.4](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T2.4.md) | T2.4: stress sheets and RON |
-| [T2.7-paint-stall](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T2.7-paint-stall.md) | T2.7 paint stalls on Orion: diagnostic campaigns |
-| [T2.7-wire](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T2.7-wire.md) | T2.7 Orion gate after the far-zoom wire cache change |
-| [T2.7](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T2.7.md) | T2.7 Orion milestone 2 gate |
-| [T2.8-optimization](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T2.8-optimization.md) | T2.8 split optimization — needs-human |
-| [T2.8-reference](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T2.8-reference.md) | T2.8 CPU validation on Orion — blocked |
-| [T2.8](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T2.8.md) | T2.8: Doc integration |
-| [T2.9](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T2.9.md) | T2.9 Far-zoom wire stubs: primitive counts and gate preparation |
-| [T3.3](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T3.3.md) | T3.3 — Wien oscillator fixture (H2 review) |
-| [T3.4](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T3.4.md) | T3.4 Gate: milestone 3 (text and goldens) |
-| [T4.1](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T4.1.md) | T4.1 connectivity: measurements |
-| [T4.2](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T4.2.md) | T4.2: hit testing and snapping |
-| [T4.6-stall](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T4.6-stall.md) | T4.6 pan/zoom stalls on Orion: diagnostic campaign |
-| [T4.6](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T4.6.md) | T4.6 Gate: milestone 4 (selection, nets, hover, and view animations) |
-| [T5.1](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T5.1.md) | T5.1: Commands, undo and redo measurements |
-| [T5.4](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T5.4.md) | T5.4 Gate: milestone 5 (commands, undo, place, move, rotate, mirror, delete) |
-| [T6.1](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/T6.1.md) | T6.1: local AddWires diagnostic |
-| [U0.3](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/U0.3.md) | U0.3 — Window chrome and goldens |
-| [U0.4](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/U0.4.md) | U0.4 Spike US2 and US3: cached popover and readout allocations |
-| [U0.5](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/U0.5.md) | U0.5 (Spike US4): `Doc::save` and `Doc::load` timing and file sizes |
-| [W1.2](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/W1.2.md) | W1.2 measurements: `Doc::runs_at` |
-| [W1.3](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/W1.3.md) | W1.3: snap rules (WD5) |
-| [W1.5](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/W1.5.md) | W1.5 measurements: one `route` call |
-| [W2.2](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/W2.2.md) | W2.2 validation and WB3 status |
-| [command-boundary](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/command-boundary.md) | Command-boundary timing cases for T2.8/T5.1 |
-| [gate-blocker-audit](https://github.com/Reid-Engineered/omnia/blob/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements/gate-blocker-audit.md) | Gate-blocker audit: T1.6 (B3) and T2.8 remaining acceptance evidence |
+| [A1.1](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/A1.1.md) | A1.1: `Doc::fork` time and size on `10k` |
+| [INV10-regressions](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/INV10-regressions.md) | INV10 connectivity regressions (PR27 follow-up) |
+| [P0.3](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/P0.3.md) | P0.3 Spike PS1: SPICE extractor and `.olib` index timing |
+| [S0.3](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/S0.3.md) | S0.3 Spike SS1: `ngspice` worker isolation & BSD-3-Clause build |
+| [S0.4](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/S0.4.md) | S0.4 / SS2 Live oscilloscope ring-buffer overhead |
+| [T0.3](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T0.3.md) | T0.3 bench harness: measurements |
+| [T0.4-ref](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T0.4-ref.md) | T0.4 S1 re-run under a controlled protocol (Windows development machine) |
+| [T0.4](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T0.4.md) | T0.4 spike measurements |
+| [T0.5](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T0.5.md) | T0.5 Spike S7: real input log |
+| [T0.8](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T0.8.md) | T0.8 Linux reference machine bring-up |
+| [T1.6-debug](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T1.6-debug.md) | T1.6 missed-present investigation |
+| [T1.6](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T1.6.md) | T1.6 Gate: milestone 1 |
+| [T2.2](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T2.2.md) | T2.2 spatial index: measurements |
+| [T2.4](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T2.4.md) | T2.4: stress sheets and RON |
+| [T2.7-paint-stall](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T2.7-paint-stall.md) | T2.7 paint stalls on Orion: diagnostic campaigns |
+| [T2.7-wire](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T2.7-wire.md) | T2.7 Orion gate after the far-zoom wire cache change |
+| [T2.7](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T2.7.md) | T2.7 Orion milestone 2 gate |
+| [T2.8-optimization](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T2.8-optimization.md) | T2.8 split optimization — needs-human |
+| [T2.8-reference](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T2.8-reference.md) | T2.8 CPU validation on Orion — blocked |
+| [T2.8](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T2.8.md) | T2.8: Doc integration |
+| [T2.9](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T2.9.md) | T2.9 Far-zoom wire stubs: primitive counts and gate preparation |
+| [T3.3](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T3.3.md) | T3.3 — Wien oscillator fixture (H2 review) |
+| [T3.4](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T3.4.md) | T3.4 Gate: milestone 3 (text and goldens) |
+| [T4.1](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T4.1.md) | T4.1 connectivity: measurements |
+| [T4.2](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T4.2.md) | T4.2: hit testing and snapping |
+| [T4.6-stall](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T4.6-stall.md) | T4.6 pan/zoom stalls on Orion: diagnostic campaign |
+| [T4.6](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T4.6.md) | T4.6 Gate: milestone 4 (selection, nets, hover, and view animations) |
+| [T5.1](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T5.1.md) | T5.1: Commands, undo and redo measurements |
+| [T5.4](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T5.4.md) | T5.4 Gate: milestone 5 (commands, undo, place, move, rotate, mirror, delete) |
+| [T6.1](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/T6.1.md) | T6.1: local AddWires diagnostic |
+| [U0.3](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/U0.3.md) | U0.3 — Window chrome and goldens |
+| [U0.4](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/U0.4.md) | U0.4 Spike US2 and US3: cached popover and readout allocations |
+| [U0.5](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/U0.5.md) | U0.5 (Spike US4): `Doc::save` and `Doc::load` timing and file sizes |
+| [W1.2](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/W1.2.md) | W1.2 measurements: `Doc::runs_at` |
+| [W1.3](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/W1.3.md) | W1.3: snap rules (WD5) |
+| [W1.5](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/W1.5.md) | W1.5 measurements: one `route` call |
+| [W2.2](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/W2.2.md) | W2.2 validation and WB3 status |
+| [command-boundary](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/command-boundary.md) | Command-boundary timing cases for T2.8/T5.1 |
+| [gate-blocker-audit](https://github.com/Reid-Engineered/omnia/blob/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements/gate-blocker-audit.md) | Gate-blocker audit: T1.6 (B3) and T2.8 remaining acceptance evidence |
 
-Raw data and scripts: [docs/measurements](https://github.com/Reid-Engineered/omnia/tree/aa09f71201bb3f1bc3e5200f135aa067c0fe098a/docs/measurements).
+Raw data and scripts: [docs/measurements](https://github.com/Reid-Engineered/omnia/tree/127b4cc6a122c42b1d0638faf05133949241812b/docs/measurements).
