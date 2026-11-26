@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/dced457eef221ede11bc1c781063c71a262f56f9/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/dced457eef221ede11bc1c781063c71a262f56f9/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/fecb2c1c81f40ba7ab1f9791487f3ce424c64e02/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/fecb2c1c81f40ba7ab1f9791487f3ce424c64e02/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -30,10 +30,10 @@ None.
 
 ## Needs human
 
-- [T6.4](https://github.com/Reid-Engineered/omnia/blob/dced457eef221ede11bc1c781063c71a262f56f9/canvas-roadmap.md#t64-gate-milestone-6--needs-human) Gate: milestone 6 · needs-human
-- [U0.3](https://github.com/Reid-Engineered/omnia/blob/dced457eef221ede11bc1c781063c71a262f56f9/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
-- [S0.3](https://github.com/Reid-Engineered/omnia/blob/dced457eef221ede11bc1c781063c71a262f56f9/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/dced457eef221ede11bc1c781063c71a262f56f9/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [T6.4](https://github.com/Reid-Engineered/omnia/blob/fecb2c1c81f40ba7ab1f9791487f3ce424c64e02/canvas-roadmap.md#t64-gate-milestone-6--needs-human) Gate: milestone 6 · needs-human
+- [U0.3](https://github.com/Reid-Engineered/omnia/blob/fecb2c1c81f40ba7ab1f9791487f3ce424c64e02/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
+- [S0.3](https://github.com/Reid-Engineered/omnia/blob/fecb2c1c81f40ba7ab1f9791487f3ce424c64e02/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/fecb2c1c81f40ba7ab1f9791487f3ce424c64e02/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
 
 ## In progress
 
