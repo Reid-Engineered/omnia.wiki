@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/b71ddabd518183979261c2a563984dbef9dcf813/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/b71ddabd518183979261c2a563984dbef9dcf813/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/bea99fdf6b6d2380600b52d5519f5f246a6066a5/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/bea99fdf6b6d2380600b52d5519f5f246a6066a5/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -17,9 +17,9 @@ for how work runs.
 | [Agent control](Agent-control-roadmap) | 42% | 11 | 0 | 15 | 0 | 0 | Milestone A1: headless read, preview, apply, undo |
 | [Application UI](Application-UI-roadmap) | 26% | 12 | 0 | 32 | 0 | 1 | Milestone U0: decisions and spikes |
 | [Simulation](Simulation-roadmap) | 8% | 2 | 0 | 20 | 0 | 1 | Milestone S0: plan, sign-off and spikes |
-| [Parts](Parts-roadmap) | 21% | 3 | 0 | 11 | 0 | 0 | Milestone P1: `omnia-parts`, containers and built-in compiler |
+| [Parts](Parts-roadmap) | 28% | 4 | 0 | 10 | 0 | 0 | Milestone P1: `omnia-parts`, containers and built-in compiler |
 | [Circuit context](Circuit-context-roadmap) | 12% | 3 | 0 | 22 | 0 | 0 | Milestone C1: the engine |
-| **All** | **40%** | 83 | 0 | 120 | 0 | 3 | |
+| **All** | **40%** | 84 | 0 | 119 | 0 | 3 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -30,9 +30,9 @@ None.
 
 ## Needs human
 
-- [T5.4](https://github.com/Reid-Engineered/omnia/blob/b71ddabd518183979261c2a563984dbef9dcf813/canvas-roadmap.md#t54-gate-milestone-5--needs-human) Gate: milestone 5 · needs-human
-- [U0.3](https://github.com/Reid-Engineered/omnia/blob/b71ddabd518183979261c2a563984dbef9dcf813/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/b71ddabd518183979261c2a563984dbef9dcf813/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [T5.4](https://github.com/Reid-Engineered/omnia/blob/bea99fdf6b6d2380600b52d5519f5f246a6066a5/canvas-roadmap.md#t54-gate-milestone-5--needs-human) Gate: milestone 5 · needs-human
+- [U0.3](https://github.com/Reid-Engineered/omnia/blob/bea99fdf6b6d2380600b52d5519f5f246a6066a5/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/bea99fdf6b6d2380600b52d5519f5f246a6066a5/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
 
 ## In progress
 
