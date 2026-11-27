@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/d7f19c6abf97aeee4c91454cb64456374816bfc4/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/d7f19c6abf97aeee4c91454cb64456374816bfc4/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/75813c3ef67e85ac8d7240dda7b985642ef6d454/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/75813c3ef67e85ac8d7240dda7b985642ef6d454/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -17,9 +17,9 @@ for how work runs.
 | [Agent control](Agent-control-roadmap) | 42% | 11 | 0 | 15 | 0 | 0 | Milestone A1: headless read, preview, apply, undo |
 | [Application UI](Application-UI-roadmap) | 26% | 12 | 0 | 32 | 0 | 1 | Milestone U0: decisions and spikes |
 | [Simulation](Simulation-roadmap) | 8% | 2 | 0 | 19 | 0 | 2 | Milestone S0: plan, sign-off and spikes |
-| [Parts](Parts-roadmap) | 50% | 7 | 0 | 7 | 0 | 0 | Milestone P1: `omnia-parts`, containers and built-in compiler |
+| [Parts](Parts-roadmap) | 57% | 8 | 0 | 6 | 0 | 0 | Milestone P1: `omnia-parts`, containers and built-in compiler |
 | [Circuit context](Circuit-context-roadmap) | 12% | 3 | 0 | 22 | 0 | 0 | Milestone C1: the engine |
-| **All** | **47%** | 98 | 0 | 104 | 0 | 4 | |
+| **All** | **48%** | 99 | 0 | 103 | 0 | 4 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -30,16 +30,16 @@ None.
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/d7f19c6abf97aeee4c91454cb64456374816bfc4/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [U0.3](https://github.com/Reid-Engineered/omnia/blob/d7f19c6abf97aeee4c91454cb64456374816bfc4/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
-- [S0.3](https://github.com/Reid-Engineered/omnia/blob/d7f19c6abf97aeee4c91454cb64456374816bfc4/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/d7f19c6abf97aeee4c91454cb64456374816bfc4/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/75813c3ef67e85ac8d7240dda7b985642ef6d454/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [U0.3](https://github.com/Reid-Engineered/omnia/blob/75813c3ef67e85ac8d7240dda7b985642ef6d454/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
+- [S0.3](https://github.com/Reid-Engineered/omnia/blob/75813c3ef67e85ac8d7240dda7b985642ef6d454/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/75813c3ef67e85ac8d7240dda7b985642ef6d454/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
 
 ## In progress
 
 None.
 
-## Ready to start (4)
+## Ready to start (3)
 
 See [Ready to start](Ready-to-start).
 
