@@ -9,6 +9,7 @@
 - [Simulation](Simulation-roadmap)
 - [Parts](Parts-roadmap)
 - [Circuit context](Circuit-context-roadmap)
+- [Plugins](Plugin-roadmap)
 
 **Views**
 
