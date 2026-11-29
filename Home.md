@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/fb4be1dc9be07e7d4de2c565110cdf17af42e761/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/fb4be1dc9be07e7d4de2c565110cdf17af42e761/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/373350d825783c287a970dea8464c3f3ae348f1a/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/373350d825783c287a970dea8464c3f3ae348f1a/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -30,12 +30,12 @@ None.
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/fb4be1dc9be07e7d4de2c565110cdf17af42e761/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/fb4be1dc9be07e7d4de2c565110cdf17af42e761/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [A1.10](https://github.com/Reid-Engineered/omnia/blob/fb4be1dc9be07e7d4de2c565110cdf17af42e761/mcp-roadmap.md#a110-gate-milestone-a1--needs-human--ha2) Gate: milestone A1 · needs-human → HA2
-- [U0.3](https://github.com/Reid-Engineered/omnia/blob/fb4be1dc9be07e7d4de2c565110cdf17af42e761/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
-- [S0.3](https://github.com/Reid-Engineered/omnia/blob/fb4be1dc9be07e7d4de2c565110cdf17af42e761/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/fb4be1dc9be07e7d4de2c565110cdf17af42e761/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/373350d825783c287a970dea8464c3f3ae348f1a/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/373350d825783c287a970dea8464c3f3ae348f1a/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [A1.10](https://github.com/Reid-Engineered/omnia/blob/373350d825783c287a970dea8464c3f3ae348f1a/mcp-roadmap.md#a110-gate-milestone-a1--needs-human--ha2) Gate: milestone A1 · needs-human → HA2
+- [U0.3](https://github.com/Reid-Engineered/omnia/blob/373350d825783c287a970dea8464c3f3ae348f1a/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
+- [S0.3](https://github.com/Reid-Engineered/omnia/blob/373350d825783c287a970dea8464c3f3ae348f1a/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/373350d825783c287a970dea8464c3f3ae348f1a/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
 
 ## In progress
 
@@ -47,6 +47,7 @@ See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
+- **2026-11-29** (Agent control) A1.10 needs-human — executed the frozen Orion campaign (`bash docs/measurements/A1.10/run.sh --with-invariants`) on `orion-laptop` (`i5-7300U`, 2 cores / 4 threads, `HD Graphics 620` [unused, …
 - **2026-11-28** (Wiring) W3.7 needs-human — prepared the Milestone W3 Orion reference campaign (`WB6` + `T2.7` table, canvas plan §2.1: 10 rotating interleaved repetitions at 100% and 125%, 140 invocations) in …
 - **2026-11-28** (Agent control) A1.10 review fixes — addressed all 5 blocking findings and 2 non-blocking notes from PR #165 independent review: (1) split `benches/agent.rs` into an uninstrumented default latency binary (standard …
 - **2026-11-28** (Agent control) A1.10 needs-human — prepared Milestone A1 gate (`AB1`, `AB2`, `AINV1`–`AINV12`, `HA2`). Added `crates/omnia-bench/benches/agent.rs` (`[[bench]]` entry and `omnia-agent` dev-dependency in …
@@ -56,6 +57,5 @@ See [Ready to start](Ready-to-start).
 - **2026-11-28** (Parts) P1.5 done (`PB1`–`PB3`, `PD2`, `PD9`, `PD10`, `PINV2`, `PINV8`–`PINV10`, `PTC-opart-roundtrip`, `PTC-hostile-opart`, `PTC-hash-provenance`) — Implemented `Catalog::mount_opart`, …
 - **2026-11-28** (Parts) P2.3 done (review of #163 addressed) — Fixed all five blocking findings from independent review of PR #163: (1) preserved legacy RON struct names with `#[serde(rename = "Sheet")]` on …
 - **2026-11-28** (Parts) P2.3 done (`PK9`, `PD3`, `PD8`, `PD10`, `XD1`, `PQ6`, `PINV4`, `PINV9`, `PINV12`, `PTC-offline-omnia`, `PTC-def-lifecycle`, `PTC-instance-refuse`, `PTC-no-lossy-save`, `PTC-hostile-embedded`, …
-- **2026-11-26** (Canvas) H4 done — Owner approved the final canvas budget and invariant report (`docs/canvas-report.md`) as-is, closing the canvas roadmap (49/49 tasks). The `W2.3` `drag-part` `B10` miss (`45` allocs/frame …
 
 All entries: [Log](Log).
