@@ -10,7 +10,7 @@ The Depends line names only tasks that are `done` (a `needs-human` dependency is
 
 | Task | Roadmap | Title | Depends |
 | --- | --- | --- | --- |
-| [P1.5](https://github.com/Reid-Engineered/omnia/blob/064b49856ea0ec44eede8540547313ea0c8dee66/parts-roadmap.md#p15-mounted-user-libraries-resolve-search-and-p1-benchmarks--todo) | [Parts](Parts-roadmap) | Mounted user libraries, resolve, search and P1 benchmarks | [P1.4](https://github.com/Reid-Engineered/omnia/blob/064b49856ea0ec44eede8540547313ea0c8dee66/parts-roadmap.md#p14-starter-library-xtask-parts-compiler-ci-step-and-static-built-ins--done) ✓ |
+| [P2.4](https://github.com/Reid-Engineered/omnia/blob/e8dc8e7e48455f550232801f864154d81244dec9/parts-roadmap.md#p24-omnia-parts-document-bridge-and-library-diff--todo) | [Parts](Parts-roadmap) | `omnia-parts` document bridge and library diff | [P1.5](https://github.com/Reid-Engineered/omnia/blob/e8dc8e7e48455f550232801f864154d81244dec9/parts-roadmap.md#p15-mounted-user-libraries-resolve-search-and-p1-benchmarks--done) ✓, [P2.3](https://github.com/Reid-Engineered/omnia/blob/e8dc8e7e48455f550232801f864154d81244dec9/parts-roadmap.md#p23-ron-version-3-v2-migration-and-file-host-behaviour--done) ✓ |
 
 ## Check by hand
 
