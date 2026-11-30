@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/9bcedaea44a17be49be683e697f8843356f0a661/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/9bcedaea44a17be49be683e697f8843356f0a661/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/9bb591ae74a31458e5b6d8126167d307eab5293f/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/9bb591ae74a31458e5b6d8126167d307eab5293f/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -19,8 +19,8 @@ for how work runs.
 | [Simulation](Simulation-roadmap) | 13% | 3 | 0 | 18 | 0 | 2 | Milestone S0: plan, sign-off and spikes |
 | [Parts](Parts-roadmap) | 92% | 13 | 0 | 1 | 0 | 0 | Milestone P3: verification and Orion gate |
 | [Circuit context](Circuit-context-roadmap) | 20% | 5 | 0 | 20 | 0 | 0 | Milestone C1: the engine |
-| [Plugins](Plugin-roadmap) | 16% | 4 | 0 | 20 | 0 | 0 | Milestone E0: plan, decisions and spikes |
-| **All** | **48%** | 112 | 0 | 112 | 0 | 6 | |
+| [Plugins](Plugin-roadmap) | 16% | 4 | 0 | 19 | 0 | 1 | Milestone E0: plan, decisions and spikes |
+| **All** | **48%** | 112 | 0 | 111 | 0 | 7 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,18 +31,19 @@ None.
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/9bcedaea44a17be49be683e697f8843356f0a661/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/9bcedaea44a17be49be683e697f8843356f0a661/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [A1.10](https://github.com/Reid-Engineered/omnia/blob/9bcedaea44a17be49be683e697f8843356f0a661/mcp-roadmap.md#a110-gate-milestone-a1--needs-human--ha2) Gate: milestone A1 · needs-human → HA2
-- [U0.3](https://github.com/Reid-Engineered/omnia/blob/9bcedaea44a17be49be683e697f8843356f0a661/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
-- [S0.3](https://github.com/Reid-Engineered/omnia/blob/9bcedaea44a17be49be683e697f8843356f0a661/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/9bcedaea44a17be49be683e697f8843356f0a661/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/9bb591ae74a31458e5b6d8126167d307eab5293f/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/9bb591ae74a31458e5b6d8126167d307eab5293f/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [A1.10](https://github.com/Reid-Engineered/omnia/blob/9bb591ae74a31458e5b6d8126167d307eab5293f/mcp-roadmap.md#a110-gate-milestone-a1--needs-human--ha2) Gate: milestone A1 · needs-human → HA2
+- [U0.3](https://github.com/Reid-Engineered/omnia/blob/9bb591ae74a31458e5b6d8126167d307eab5293f/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
+- [S0.3](https://github.com/Reid-Engineered/omnia/blob/9bb591ae74a31458e5b6d8126167d307eab5293f/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/9bb591ae74a31458e5b6d8126167d307eab5293f/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/9bb591ae74a31458e5b6d8126167d307eab5293f/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
 None.
 
-## Ready to start (6)
+## Ready to start (5)
 
 See [Ready to start](Ready-to-start).
 
@@ -56,7 +57,7 @@ See [Ready to start](Ready-to-start).
 - **2026-11-29** (Circuit context) C1.1 done — added transaction-level `NetDelta` (`retired`, `created`, `mapping`, `moved`, `labels`, `renumbered`, with `NetMember`, `MovedMember`, `NetMapping`, `NetRenumber`, and …
 - **2026-11-29** (Circuit context) C1.9 review fixes — addressed pass-1 (`f3de32c7`) and pass-2 (`383d078f`) independent review findings: extended CD18 (`context-plan.md`) and `PinSortKey::cmp_cd18` …
 - **2026-11-29** (Circuit context) C1.9 done — added `DocLineage` (`u64` from process-wide atomic counter) and `Doc::lineage()` in `crates/omnia-doc/src/doc.rs` (re-exported in `lib.rs`, hand-written `Default`, fresh per …
-- **2026-11-29** (Plugins) E0.3 review fixes (pass 3) — Gated `VerifiedEntry.path` with `#[cfg(windows)]` in `docs/measurements/E0.3/spike/src/lib.rs` (clearing the sole blocking Linux `dead_code` clippy warning from pass-3 …
-- **2026-11-29** (Plugins) E0.3 review fixes (pass 2) — Addressed all 6 findings from pass-2 independent review of `e4eab00`: (1) upgraded cache authentication to RFC 2104 HMAC-SHA-256 keyed by the campaign CSPRNG …
+- **2026-11-29** (Plugins) E0.4 review fixes — Addressed all independent pass-1 review findings on `a506fa0`: (1) bounded both `accept` and the `Hello` bearer-token exchange under `HANDSHAKE_TIMEOUT` on Linux …
+- **2026-11-29** (Plugins) E0.4 needs-human (`ES2`) — Implemented `bench spike plugin-surface` (`crates/omnia-bench/src/spike/plugin_surface.rs`, wired in `spike/mod.rs` and `main.rs`) with an out-of-process `--sidecar` …
 
 All entries: [Log](Log).
