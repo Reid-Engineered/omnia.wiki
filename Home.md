@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/cb27408a6c19801136027ba5b01df68a11cd9f08/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/cb27408a6c19801136027ba5b01df68a11cd9f08/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/a82bdce08b70525d397e656934cde2f824672789/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/a82bdce08b70525d397e656934cde2f824672789/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -19,8 +19,8 @@ for how work runs.
 | [Simulation](Simulation-roadmap) | 13% | 3 | 0 | 18 | 0 | 2 | Milestone S0: plan, sign-off and spikes |
 | [Parts](Parts-roadmap) | 92% | 13 | 0 | 1 | 0 | 0 | Milestone P3: verification and Orion gate |
 | [Circuit context](Circuit-context-roadmap) | 16% | 4 | 0 | 21 | 0 | 0 | Milestone C1: the engine |
-| [Plugins](Plugin-roadmap) | 8% | 2 | 0 | 22 | 0 | 0 | Milestone E0: plan, decisions and spikes |
-| **All** | **47%** | 109 | 0 | 115 | 0 | 6 | |
+| [Plugins](Plugin-roadmap) | 12% | 3 | 0 | 21 | 0 | 0 | Milestone E0: plan, decisions and spikes |
+| **All** | **47%** | 110 | 0 | 114 | 0 | 6 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,12 +31,12 @@ None.
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/cb27408a6c19801136027ba5b01df68a11cd9f08/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/cb27408a6c19801136027ba5b01df68a11cd9f08/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [A1.10](https://github.com/Reid-Engineered/omnia/blob/cb27408a6c19801136027ba5b01df68a11cd9f08/mcp-roadmap.md#a110-gate-milestone-a1--needs-human--ha2) Gate: milestone A1 · needs-human → HA2
-- [U0.3](https://github.com/Reid-Engineered/omnia/blob/cb27408a6c19801136027ba5b01df68a11cd9f08/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
-- [S0.3](https://github.com/Reid-Engineered/omnia/blob/cb27408a6c19801136027ba5b01df68a11cd9f08/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/cb27408a6c19801136027ba5b01df68a11cd9f08/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/a82bdce08b70525d397e656934cde2f824672789/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/a82bdce08b70525d397e656934cde2f824672789/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [A1.10](https://github.com/Reid-Engineered/omnia/blob/a82bdce08b70525d397e656934cde2f824672789/mcp-roadmap.md#a110-gate-milestone-a1--needs-human--ha2) Gate: milestone A1 · needs-human → HA2
+- [U0.3](https://github.com/Reid-Engineered/omnia/blob/a82bdce08b70525d397e656934cde2f824672789/ui-roadmap.md#u03-spike-us1-and-us5-chrome-and-goldens--needs-human--uh1) Spike US1 and US5: chrome and goldens · needs-human → UH1
+- [S0.3](https://github.com/Reid-Engineered/omnia/blob/a82bdce08b70525d397e656934cde2f824672789/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/a82bdce08b70525d397e656934cde2f824672789/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
 
 ## In progress
 
@@ -55,8 +55,8 @@ See [Ready to start](Ready-to-start).
 - **2026-11-29** (Parts) P2.5 done (`PB4`, `PB5`, `PD3`, `PD6`, `PD8`, `PD11`, `PINV4`, `UB10`, `B9`, `INV7`) — Added `StressSheet::Embedded10k` (`EMBEDDED_10K_DEF_COUNT = 50`, `Embedded10kPair`, …
 - **2026-11-29** (Circuit context) C1.9 review fixes — addressed pass-1 (`f3de32c7`) and pass-2 (`383d078f`) independent review findings: extended CD18 (`context-plan.md`) and `PinSortKey::cmp_cd18` …
 - **2026-11-29** (Circuit context) C1.9 done — added `DocLineage` (`u64` from process-wide atomic counter) and `Doc::lineage()` in `crates/omnia-doc/src/doc.rs` (re-exported in `lib.rs`, hand-written `Default`, fresh per …
-- **2026-11-29** (Plugins) E0.2 review fixes — Addressed all independent review findings on `3b1fe7a`–`7db2640`: (1) tightened `ED12` in …
-- **2026-11-29** (Plugins) E0.2 done (`HE0`) — Recorded owner sign-off on `HE0` (2026-11-29), flipping `EB1`–`EB5`, `EB7`–`EB9`, `EK1`–`EK12` and `ED11`–`ED13` from `PROPOSED` to `DECIDED` (`EB6` remains `HYPOTHESIS` until …
-- **2026-11-28** (Wiring) W3.7 needs-human — prepared the Milestone W3 Orion reference campaign (`WB6` + `T2.7` table, canvas plan §2.1: 10 rotating interleaved repetitions at 100% and 125%, 140 invocations) in …
+- **2026-11-29** (Plugins) E1.1 pass-4 review doc alignment — Updated `EK3` in [plugin-plan.md](https://github.com/Reid-Engineered/omnia/blob/a82bdce08b70525d397e656934cde2f824672789/plugin-plan.md) to document …
+- **2026-11-29** (Plugins) E1.1 pass-3 review fixes — Addressed all 5 pass-3 independent review findings on `ad9cdea`: (1) replaced full-prefix maps in `PathRegistry` with a component trie keyed by …
+- **2026-11-29** (Plugins) E1.1 pass-2 review fixes — Addressed all 10 pass-2 independent review findings on `456f65c`: (1) removed UB on Windows `FILE_FULL_DIR_INFO` by deriving all header and UTF-16 filename pointers …
 
 All entries: [Log](Log).
