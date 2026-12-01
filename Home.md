@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/d52c34be5acea66ba509db4cea69bb6b7b6fe424/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/d52c34be5acea66ba509db4cea69bb6b7b6fe424/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/0033163711124bd58255f49e3dc3d767b2b52ef1/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/0033163711124bd58255f49e3dc3d767b2b52ef1/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -14,13 +14,13 @@ for how work runs.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [Canvas](Canvas-roadmap) | 100% | 48 | 0 | 0 | 0 | 0 | all done |
 | [Wiring](Wiring-roadmap) | 64% | 16 | 0 | 7 | 0 | 2 | Milestone W2: wires follow moved parts |
-| [Agent control](Agent-control-roadmap) | 61% | 16 | 0 | 10 | 0 | 0 | Milestone A2: planner-backed tools and parity |
+| [Agent control](Agent-control-roadmap) | 65% | 17 | 0 | 9 | 0 | 0 | Milestone A2: planner-backed tools and parity |
 | [Application UI](Application-UI-roadmap) | 46% | 21 | 0 | 24 | 0 | 0 | Milestone U1: the workspace shell |
 | [Simulation](Simulation-roadmap) | 34% | 8 | 0 | 13 | 0 | 2 | Milestone S0: plan, sign-off and spikes |
 | [Parts](Parts-roadmap) | 92% | 13 | 0 | 1 | 0 | 0 | Milestone P3: verification and Orion gate |
 | [Circuit context](Circuit-context-roadmap) | 36% | 9 | 0 | 16 | 0 | 0 | Milestone C1: the engine |
 | [Plugins](Plugin-roadmap) | 20% | 5 | 0 | 18 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **59%** | 136 | 0 | 89 | 0 | 5 | |
+| **All** | **59%** | 137 | 0 | 88 | 0 | 5 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,11 +31,11 @@ None.
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/d52c34be5acea66ba509db4cea69bb6b7b6fe424/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/d52c34be5acea66ba509db4cea69bb6b7b6fe424/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [S0.3](https://github.com/Reid-Engineered/omnia/blob/d52c34be5acea66ba509db4cea69bb6b7b6fe424/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/d52c34be5acea66ba509db4cea69bb6b7b6fe424/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/d52c34be5acea66ba509db4cea69bb6b7b6fe424/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/0033163711124bd58255f49e3dc3d767b2b52ef1/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/0033163711124bd58255f49e3dc3d767b2b52ef1/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [S0.3](https://github.com/Reid-Engineered/omnia/blob/0033163711124bd58255f49e3dc3d767b2b52ef1/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/0033163711124bd58255f49e3dc3d767b2b52ef1/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/0033163711124bd58255f49e3dc3d767b2b52ef1/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
@@ -47,6 +47,7 @@ See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
+- **2026-12-01** (Agent control) A3.1 done — added the transport-neutral, async-free step-function job model in `crates/omnia-agent/src/jobs.rs` and re-exported its public API from `crates/omnia-agent/src/lib.rs` (`mcp-plan.md` …
 - **2026-12-01** (Application UI) U2.4 done — Dialogs, modal layer, and toasts (`UD5`, `UD7`, `UD11`, `UK12`, `UINV1`, `UINV2`, `UINV7`, `UINV9`, `UINV13`, `UINV14`, `UQ14`, `UQ15`, `UTC-close-dirty`, `UTC-quit-dirty`, …
 - **2026-12-01** (Application UI) U2.3 done — File actions (UD7, UD8, UG4, UG10, UINV1, UINV7, UINV14, PD8, PTC-unknown-symbol, UTC-open, UTC-open-twice, UTC-open-bad, UTC-open-drop, UTC-save-untitled, UTC-save-cancel, …
 - **2026-12-01** (Simulation) S1.5 done — Owner decision 2026-12-01 approved ignoring `RUSTSEC-2024-0436` (`paste` unmaintained, reached transitively through pinned `risc-c` via `faer`/`gemm`/`pulp`/`peroxide`) in `deny.toml` …
@@ -56,6 +57,5 @@ See [Ready to start](Ready-to-start).
 - **2026-11-30** (Agent control) A2.4 done — added read-only SVG rendering operation `render_svg` (`omnia_render_svg {doc_id, area?, theme}`) in `crates/omnia-agent/src/render.rs` (`INV6`, `K5`–`K8`, `AD8`, `AINV3`, `AINV5`, …
 - **2026-11-30** (Agent control) A2.2 done — added optional `invert_follow: bool` (omitted / default `false`) on `move` and `reorient` edit operations (`EditOp::Move`, `EditOp::Reorient`) and built `FollowPolicy` from the session's …
 - **2026-11-30** (Agent control) A2.1 done — added read-only planner query operations `route` (`omnia_route`), `snap` (`omnia_snap`) and `hit` (`omnia_hit`) in `crates/omnia-agent/src/plan_tools.rs` backing …
-- **2026-11-30** (Agent control) A1.10 done (HA2 accepted) — owner completed the `mcp-plan.md` section 13 safe edit loop against `omnia mcp --root <throwaway-dir>` (built from `44aa0d0`, including PR #182) from an external MCP …
 
 All entries: [Log](Log).
