@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/97b7646e0f11a2a4a7bab62a6fdc1b7e0f4a23e0/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/97b7646e0f11a2a4a7bab62a6fdc1b7e0f4a23e0/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/1c12e3ed2657d4bfb8c9a8a3bc003348d4746a62/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/1c12e3ed2657d4bfb8c9a8a3bc003348d4746a62/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -14,13 +14,13 @@ for how work runs.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [Canvas](Canvas-roadmap) | 100% | 48 | 0 | 0 | 0 | 0 | all done |
 | [Wiring](Wiring-roadmap) | 64% | 16 | 0 | 7 | 0 | 2 | Milestone W2: wires follow moved parts |
-| [Agent control](Agent-control-roadmap) | 57% | 15 | 0 | 11 | 0 | 0 | Milestone A2: planner-backed tools and parity |
+| [Agent control](Agent-control-roadmap) | 61% | 16 | 0 | 10 | 0 | 0 | Milestone A2: planner-backed tools and parity |
 | [Application UI](Application-UI-roadmap) | 33% | 15 | 0 | 30 | 0 | 0 | Milestone U1: the workspace shell |
 | [Simulation](Simulation-roadmap) | 26% | 6 | 0 | 15 | 0 | 2 | Milestone S0: plan, sign-off and spikes |
 | [Parts](Parts-roadmap) | 92% | 13 | 0 | 1 | 0 | 0 | Milestone P3: verification and Orion gate |
 | [Circuit context](Circuit-context-roadmap) | 20% | 5 | 0 | 20 | 0 | 0 | Milestone C1: the engine |
 | [Plugins](Plugin-roadmap) | 20% | 5 | 0 | 18 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **53%** | 123 | 0 | 102 | 0 | 5 | |
+| **All** | **53%** | 124 | 0 | 101 | 0 | 5 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,11 +31,11 @@ None.
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/97b7646e0f11a2a4a7bab62a6fdc1b7e0f4a23e0/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/97b7646e0f11a2a4a7bab62a6fdc1b7e0f4a23e0/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [S0.3](https://github.com/Reid-Engineered/omnia/blob/97b7646e0f11a2a4a7bab62a6fdc1b7e0f4a23e0/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/97b7646e0f11a2a4a7bab62a6fdc1b7e0f4a23e0/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/97b7646e0f11a2a4a7bab62a6fdc1b7e0f4a23e0/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/1c12e3ed2657d4bfb8c9a8a3bc003348d4746a62/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/1c12e3ed2657d4bfb8c9a8a3bc003348d4746a62/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [S0.3](https://github.com/Reid-Engineered/omnia/blob/1c12e3ed2657d4bfb8c9a8a3bc003348d4746a62/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/1c12e3ed2657d4bfb8c9a8a3bc003348d4746a62/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/1c12e3ed2657d4bfb8c9a8a3bc003348d4746a62/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
@@ -47,6 +47,7 @@ See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
+- **2026-11-30** (Agent control) A2.3 done — added optional `with_wires: bool` (omitted / default `false` per `WQ4`) to `EditOp::Delete` (`delete`), mapping `with_wires` directly onto `Command::Delete { items, with_wires }` (`WD10`) …
 - **2026-11-30** (Agent control) A2.4 done — added read-only SVG rendering operation `render_svg` (`omnia_render_svg {doc_id, area?, theme}`) in `crates/omnia-agent/src/render.rs` (`INV6`, `K5`–`K8`, `AD8`, `AINV3`, `AINV5`, …
 - **2026-11-30** (Agent control) A2.2 done — added optional `invert_follow: bool` (omitted / default `false`) on `move` and `reorient` edit operations (`EditOp::Move`, `EditOp::Reorient`) and built `FollowPolicy` from the session's …
 - **2026-11-30** (Agent control) A2.1 done — added read-only planner query operations `route` (`omnia_route`), `snap` (`omnia_snap`) and `hit` (`omnia_hit`) in `crates/omnia-agent/src/plan_tools.rs` backing …
@@ -56,6 +57,5 @@ See [Ready to start](Ready-to-start).
 - **2026-11-30** (Application UI) U1.5 done — Title bar, menu bar and the `KeyTarget` router (UD1, UD2, UD3, UK2, UQ14, UQ15; UG15–UG17). New `crates/omnia-app/src/key_target.rs`: `KeyTargetRouter` ( …
 - **2026-11-30** (Application UI) U0.6 done — Tabulated `US1`–`US5` against what each decides in `docs/measurements/U0-results.md` from `U0.3.md`, `U0.4.md` and `U0.5.md`, and updated `ui-plan.md` to match. Outcomes: `US1` (`U0.3`, …
 - **2026-11-30** (Simulation) S3.2 done — Review fixes for PR #189. Rail pills clear the supply stubs and reserve their painted margins in label placement. The Wien fixture routes channel B below the negative pill. ERC005 covers …
-- **2026-11-30** (Simulation) S3.2 done — Added catalog-backed XSC1, XMM1 and XBP1 symbols and strip placement (SD10, XD3, XD5). Input loads default to 10 MΩ to ground and support ideal open (SQ5). Document ERC reports an unwired …
 
 All entries: [Log](Log).
