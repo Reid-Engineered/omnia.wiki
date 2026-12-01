@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/aa84abad9b048177d6632e6be749f4e08263e022/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/aa84abad9b048177d6632e6be749f4e08263e022/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/e6ee670d93861c5dc91fcb66d8a86363cad5f7ca/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/e6ee670d93861c5dc91fcb66d8a86363cad5f7ca/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -16,11 +16,11 @@ for how work runs.
 | [Wiring](Wiring-roadmap) | 64% | 16 | 0 | 7 | 0 | 2 | Milestone W2: wires follow moved parts |
 | [Agent control](Agent-control-roadmap) | 61% | 16 | 0 | 10 | 0 | 0 | Milestone A2: planner-backed tools and parity |
 | [Application UI](Application-UI-roadmap) | 42% | 19 | 0 | 26 | 0 | 0 | Milestone U1: the workspace shell |
-| [Simulation](Simulation-roadmap) | 30% | 7 | 0 | 14 | 0 | 2 | Milestone S0: plan, sign-off and spikes |
+| [Simulation](Simulation-roadmap) | 34% | 8 | 0 | 13 | 0 | 2 | Milestone S0: plan, sign-off and spikes |
 | [Parts](Parts-roadmap) | 92% | 13 | 0 | 1 | 0 | 0 | Milestone P3: verification and Orion gate |
 | [Circuit context](Circuit-context-roadmap) | 28% | 7 | 0 | 18 | 0 | 0 | Milestone C1: the engine |
 | [Plugins](Plugin-roadmap) | 20% | 5 | 0 | 18 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **56%** | 131 | 0 | 94 | 0 | 5 | |
+| **All** | **57%** | 132 | 0 | 93 | 0 | 5 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,22 +31,23 @@ None.
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/aa84abad9b048177d6632e6be749f4e08263e022/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/aa84abad9b048177d6632e6be749f4e08263e022/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [S0.3](https://github.com/Reid-Engineered/omnia/blob/aa84abad9b048177d6632e6be749f4e08263e022/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/aa84abad9b048177d6632e6be749f4e08263e022/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/aa84abad9b048177d6632e6be749f4e08263e022/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/e6ee670d93861c5dc91fcb66d8a86363cad5f7ca/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/e6ee670d93861c5dc91fcb66d8a86363cad5f7ca/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [S0.3](https://github.com/Reid-Engineered/omnia/blob/e6ee670d93861c5dc91fcb66d8a86363cad5f7ca/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/e6ee670d93861c5dc91fcb66d8a86363cad5f7ca/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/e6ee670d93861c5dc91fcb66d8a86363cad5f7ca/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
 None.
 
-## Ready to start (14)
+## Ready to start (13)
 
 See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
+- **2026-12-01** (Simulation) S1.5 done — Owner decision 2026-12-01 approved ignoring `RUSTSEC-2024-0436` (`paste` unmaintained, reached transitively through pinned `risc-c` via `faer`/`gemm`/`pulp`/`peroxide`) in `deny.toml` …
 - **2026-11-30** (Agent control) A2.3 done — added optional `with_wires: bool` (omitted / default `false` per `WQ4`) to `EditOp::Delete` (`delete`), mapping `with_wires` directly onto `Command::Delete { items, with_wires }` (`WD10`) …
 - **2026-11-30** (Agent control) A2.4 done — added read-only SVG rendering operation `render_svg` (`omnia_render_svg {doc_id, area?, theme}`) in `crates/omnia-agent/src/render.rs` (`INV6`, `K5`–`K8`, `AD8`, `AINV3`, `AINV5`, …
 - **2026-11-30** (Agent control) A2.2 done — added optional `invert_follow: bool` (omitted / default `false`) on `move` and `reorient` edit operations (`EditOp::Move`, `EditOp::Reorient`) and built `FollowPolicy` from the session's …
@@ -56,6 +57,5 @@ See [Ready to start](Ready-to-start).
 - **2026-11-30** (Application UI) U1.8 merge with U2.2 - Merged `origin/main` (`dd1b22b`, U2.2 documents and tabs) into the U1.8 branch. The `workspace.rs` conflict was the anticipated integration: U2.2 supplied document counts and …
 - **2026-11-30** (Application UI) U2.2 done — Documents and tabs (`UD4`, `UD6`, `UINV2`, `UINV6`, `UINV8`, `UTC-new`, `UTC-tabs`). New `crates/omnia-app/src/document.rs` (`mod document;` in `lib.rs`): `Document` owns its …
 - **2026-11-30** (Application UI) U2.6 done — Implemented `crates/omnia-app/src/persist.rs` (`UD10`, `UD14`, `UINV10`, `UK1`, `UK13`, `UK14`, `UTC-recent`, `WD12`, `WK10`, `UQ5`, `UQ12`), added `pub mod persist;` in …
-- **2026-11-30** (Application UI) U1.8 review fixes - Independent review of `8a56162` (no blocking findings; both done-when checks held). Two major fixes. (1) Spec strings (UD18, UD19): the idle message is `Ready · F1 for help` …
 
 All entries: [Log](Log).
