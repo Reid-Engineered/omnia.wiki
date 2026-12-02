@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/2b4cbf8d694d2fd40a6ae0d26f8a4aef52fb0e1f/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/2b4cbf8d694d2fd40a6ae0d26f8a4aef52fb0e1f/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/f9f8cf8e38eb98c02bbff70cb2930c96f19dfff4/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/f9f8cf8e38eb98c02bbff70cb2930c96f19dfff4/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -31,12 +31,12 @@ None.
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/2b4cbf8d694d2fd40a6ae0d26f8a4aef52fb0e1f/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/2b4cbf8d694d2fd40a6ae0d26f8a4aef52fb0e1f/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [U2.8](https://github.com/Reid-Engineered/omnia/blob/2b4cbf8d694d2fd40a6ae0d26f8a4aef52fb0e1f/ui-roadmap.md#u28-gate-milestone-u2--needs-human) Gate: milestone U2 · needs-human
-- [S0.3](https://github.com/Reid-Engineered/omnia/blob/2b4cbf8d694d2fd40a6ae0d26f8a4aef52fb0e1f/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/2b4cbf8d694d2fd40a6ae0d26f8a4aef52fb0e1f/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/2b4cbf8d694d2fd40a6ae0d26f8a4aef52fb0e1f/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/f9f8cf8e38eb98c02bbff70cb2930c96f19dfff4/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/f9f8cf8e38eb98c02bbff70cb2930c96f19dfff4/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [U2.8](https://github.com/Reid-Engineered/omnia/blob/f9f8cf8e38eb98c02bbff70cb2930c96f19dfff4/ui-roadmap.md#u28-gate-milestone-u2--needs-human) Gate: milestone U2 · needs-human
+- [S0.3](https://github.com/Reid-Engineered/omnia/blob/f9f8cf8e38eb98c02bbff70cb2930c96f19dfff4/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/f9f8cf8e38eb98c02bbff70cb2930c96f19dfff4/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/f9f8cf8e38eb98c02bbff70cb2930c96f19dfff4/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
