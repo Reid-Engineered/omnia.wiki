@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/820a012831d84203f8f664e5a931412b4555da43/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/820a012831d84203f8f664e5a931412b4555da43/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/dafdeb54cd678830857e6233b87b6fef8dc61efe/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/dafdeb54cd678830857e6233b87b6fef8dc61efe/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -16,11 +16,11 @@ for how work runs.
 | [Wiring](Wiring-roadmap) | 64% | 16 | 0 | 7 | 0 | 2 | Milestone W2: wires follow moved parts |
 | [Agent control](Agent-control-roadmap) | 69% | 18 | 0 | 8 | 0 | 0 | Milestone A3: jobs |
 | [Application UI](Application-UI-roadmap) | 53% | 24 | 0 | 21 | 0 | 0 | Milestone U1: the workspace shell |
-| [Simulation](Simulation-roadmap) | 34% | 8 | 0 | 13 | 0 | 2 | Milestone S0: plan, sign-off and spikes |
+| [Simulation](Simulation-roadmap) | 39% | 9 | 0 | 13 | 0 | 1 | Milestone S0: plan, sign-off and spikes |
 | [Parts](Parts-roadmap) | 100% | 14 | 0 | 0 | 0 | 0 | all done |
 | [Circuit context](Circuit-context-roadmap) | 40% | 10 | 0 | 15 | 0 | 0 | Milestone C1: the engine |
 | [Plugins](Plugin-roadmap) | 20% | 5 | 0 | 18 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **62%** | 143 | 0 | 82 | 0 | 5 | |
+| **All** | **62%** | 144 | 0 | 82 | 0 | 4 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,23 +31,23 @@ None.
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/820a012831d84203f8f664e5a931412b4555da43/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/820a012831d84203f8f664e5a931412b4555da43/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [S0.3](https://github.com/Reid-Engineered/omnia/blob/820a012831d84203f8f664e5a931412b4555da43/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/820a012831d84203f8f664e5a931412b4555da43/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/820a012831d84203f8f664e5a931412b4555da43/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/dafdeb54cd678830857e6233b87b6fef8dc61efe/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/dafdeb54cd678830857e6233b87b6fef8dc61efe/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/dafdeb54cd678830857e6233b87b6fef8dc61efe/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/dafdeb54cd678830857e6233b87b6fef8dc61efe/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
 None.
 
-## Ready to start (13)
+## Ready to start (14)
 
 See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
 - **2026-12-02** (Application UI) U2.8 done — Orion reference campaign (`attempt-em5RKN6c`, `docs/measurements/U2.8/orion-2026-12-01-pass/`) passed every gated check at both `100%` (`1920x1080`) and `125%` (`1536x864`) on clean …
+- **2026-12-02** (Simulation) S0.3 done — Owner approved Option 1 in session on 2026-12-02 (recorded in PR #216) for `src/frontend/numparam` (LGPLv2+) in `docs/measurements/S0.3.md`: amended `SD12` and `SINV11` in `sim-plan.md` …
 - **2026-12-02** (Parts) P3.1 done (`HP1` accepted) — PR #215 merged to `main` (`660d3a4`, zero Rust/plan diff vs `cbc08e0`), PR #179 passed independent review and all 5 CI checks (`a1f0cb8`), and the owner accepted `HP1` …
 - **2026-12-02** (Parts) P3.1 needs-human (`HP1`) — All dependencies (`U2.8`, `A1.10`) are `done`. Ran the full Orion reference campaign (`docs/measurements/P3.1/run.sh`, section 2.1; remote start via …
 - **2026-12-01** (Agent control) A2.5 done — owner accepted the Orion campaign at `4db5783`. AB1 median run p99 was 0.153051 ms (0.092508–0.223181 ms); AB2 was 4.301479 ms (3.193685–4.884109 ms), with 3,170,004 B peak extra heap …
@@ -56,6 +56,5 @@ See [Ready to start](Ready-to-start).
 - **2026-12-01** (Agent control) A3.1 done — added the transport-neutral, async-free step-function job model in `crates/omnia-agent/src/jobs.rs` and re-exported its public API from `crates/omnia-agent/src/lib.rs` (`mcp-plan.md` …
 - **2026-12-01** (Application UI) U2.8 needs-human — Milestone U2 gate harness and Orion section 2.1 campaign prepared (`UB2`, `UB4`, `UB6`, `UB9`, `UB10`, `UTC-idle`, `UINV5`–`UINV10`, `UINV13`, `UINV14`, `UQ16`). Per dated owner …
 - **2026-12-01** (Application UI) U2.7 review fixes — Independent review (`claude-opus-5-5`, PR #210): resolved 1 major, 7 minor, and 5 nit findings. (1) M1 multi-instance locking: added `<id>.lock` (`std::fs::File::try_lock`, zero …
-- **2026-12-01** (Application UI) U2.7 done — Autosave and recovery (`UD9`, `UD10`, `UD11`, `UD14`, `UK12`, `UQ5`, `UINV1`, `UINV2`, `UINV9`, `UINV10`, `UINV13`, `UINV14`, `UB10`, `UTC-recovery`). New …
 
 All entries: [Log](Log).
