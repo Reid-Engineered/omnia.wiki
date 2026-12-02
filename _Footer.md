@@ -1,1 +1,1 @@
-Generated from [`f9f8cf8e38eb`](https://github.com/Reid-Engineered/omnia/tree/f9f8cf8e38eb98c02bbff70cb2930c96f19dfff4) by `.github/wiki/build_wiki.py`. Hand edits are overwritten.
+Generated from [`a0de6d6bc3ba`](https://github.com/Reid-Engineered/omnia/tree/a0de6d6bc3ba04eabd36e0e650a0ddadb414135f) by `.github/wiki/build_wiki.py`. Hand edits are overwritten.
