@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/1906143d04754b027cb103496d1dd0ecc8ba1a4b/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/1906143d04754b027cb103496d1dd0ecc8ba1a4b/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/b1914deb92438cef2de818b745aecf1357da7d80/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/b1914deb92438cef2de818b745aecf1357da7d80/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -16,11 +16,11 @@ for how work runs.
 | [Wiring](Wiring-roadmap) | 64% | 16 | 0 | 7 | 0 | 2 | Milestone W2: wires follow moved parts |
 | [Agent control](Agent-control-roadmap) | 69% | 18 | 0 | 8 | 0 | 0 | Milestone A3: jobs |
 | [Application UI](Application-UI-roadmap) | 53% | 24 | 0 | 21 | 0 | 0 | Milestone U1: the workspace shell |
-| [Simulation](Simulation-roadmap) | 43% | 10 | 0 | 13 | 0 | 0 | Milestone S1: core IR, ERC, netlist, models, and dual `SimEngine` backends |
+| [Simulation](Simulation-roadmap) | 47% | 11 | 0 | 12 | 0 | 0 | Milestone S2: dual-engine differential parity, Wien oscillator, and solver gate |
 | [Parts](Parts-roadmap) | 100% | 14 | 0 | 0 | 0 | 0 | all done |
 | [Circuit context](Circuit-context-roadmap) | 40% | 10 | 0 | 15 | 0 | 0 | Milestone C1: the engine |
 | [Plugins](Plugin-roadmap) | 20% | 5 | 0 | 18 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **63%** | 145 | 0 | 82 | 0 | 3 | |
+| **All** | **63%** | 146 | 0 | 81 | 0 | 3 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,9 +31,9 @@ None.
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/1906143d04754b027cb103496d1dd0ecc8ba1a4b/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/1906143d04754b027cb103496d1dd0ecc8ba1a4b/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/1906143d04754b027cb103496d1dd0ecc8ba1a4b/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/b1914deb92438cef2de818b745aecf1357da7d80/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/b1914deb92438cef2de818b745aecf1357da7d80/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/b1914deb92438cef2de818b745aecf1357da7d80/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
@@ -46,6 +46,7 @@ See [Ready to start](Ready-to-start).
 ## Latest log entries
 
 - **2026-12-02** (Application UI) U2.8 done — Orion reference campaign (`attempt-em5RKN6c`, `docs/measurements/U2.8/orion-2026-12-01-pass/`) passed every gated check at both `100%` (`1920x1080`) and `125%` (`1536x864`) on clean …
+- **2026-12-02** (Simulation) S1.6 done — Implemented `crates/omnia-sim-ngspice/` (`NgspiceEngine: SimEngine`, `NgspiceConfig`, bounded binary framed stdio IPC `protocol`, `SD13` `SourceMap`-attributed error mapping, `SK2` …
 - **2026-12-02** (Simulation) S0.4 done — Completed the Orion Linux (`i5-7300U`, Intel HD 620 / `Mesa 26.2.3-arch1.1`, Arch Linux `7.2.7-arch1-1`, Wayland fullscreen eDP-1 `1920x1080 @ 60.008 Hz`, AC `Mains=1`, `4x performance` …
 - **2026-12-02** (Simulation) S0.3 done — Owner approved Option 1 in session on 2026-12-02 (recorded in PR #216) for `src/frontend/numparam` (LGPLv2+) in `docs/measurements/S0.3.md`: amended `SD12` and `SINV11` in `sim-plan.md` …
 - **2026-12-02** (Parts) P3.1 done (`HP1` accepted) — PR #215 merged to `main` (`660d3a4`, zero Rust/plan diff vs `cbc08e0`), PR #179 passed independent review and all 5 CI checks (`a1f0cb8`), and the owner accepted `HP1` …
@@ -54,6 +55,5 @@ See [Ready to start](Ready-to-start).
 - **2026-12-01** (Agent control) A2.5 needs-human — updated from main with the A3.1 log retained. The reviewed runner now verifies the reference CPU and DMI product before building, records tracked source hashes and build overrides, …
 - **2026-12-01** (Agent control) A2.5 needs-human — prepared the frozen Orion repeat of A1.10 (`AB1`, `AB2`, `AINV1`–`AINV12`) in `docs/measurements/A2.5/`. On arm64 at `d52c34b`, the 1,280-case fork property, dependency check, 29 …
 - **2026-12-01** (Agent control) A3.1 done — added the transport-neutral, async-free step-function job model in `crates/omnia-agent/src/jobs.rs` and re-exported its public API from `crates/omnia-agent/src/lib.rs` (`mcp-plan.md` …
-- **2026-12-01** (Application UI) U2.8 needs-human — Milestone U2 gate harness and Orion section 2.1 campaign prepared (`UB2`, `UB4`, `UB6`, `UB9`, `UB10`, `UTC-idle`, `UINV5`–`UINV10`, `UINV13`, `UINV14`, `UQ16`). Per dated owner …
 
 All entries: [Log](Log).
