@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/5eff47c7641e7034af23d8fc8e07a1b33ec0b47b/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/5eff47c7641e7034af23d8fc8e07a1b33ec0b47b/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/f85e9846914b1cf7f82820685a7933e4fefd9187/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/f85e9846914b1cf7f82820685a7933e4fefd9187/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -18,9 +18,9 @@ for how work runs.
 | [Application UI](Application-UI-roadmap) | 48% | 22 | 0 | 23 | 0 | 0 | Milestone U1: the workspace shell |
 | [Simulation](Simulation-roadmap) | 34% | 8 | 0 | 13 | 0 | 2 | Milestone S0: plan, sign-off and spikes |
 | [Parts](Parts-roadmap) | 92% | 13 | 0 | 1 | 0 | 0 | Milestone P3: verification and Orion gate |
-| [Circuit context](Circuit-context-roadmap) | 36% | 9 | 0 | 16 | 0 | 0 | Milestone C1: the engine |
+| [Circuit context](Circuit-context-roadmap) | 40% | 10 | 0 | 15 | 0 | 0 | Milestone C1: the engine |
 | [Plugins](Plugin-roadmap) | 20% | 5 | 0 | 18 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **60%** | 139 | 0 | 86 | 0 | 5 | |
+| **All** | **60%** | 140 | 0 | 85 | 0 | 5 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,11 +31,11 @@ None.
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/5eff47c7641e7034af23d8fc8e07a1b33ec0b47b/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/5eff47c7641e7034af23d8fc8e07a1b33ec0b47b/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [S0.3](https://github.com/Reid-Engineered/omnia/blob/5eff47c7641e7034af23d8fc8e07a1b33ec0b47b/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
-- [S0.4](https://github.com/Reid-Engineered/omnia/blob/5eff47c7641e7034af23d8fc8e07a1b33ec0b47b/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/5eff47c7641e7034af23d8fc8e07a1b33ec0b47b/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/f85e9846914b1cf7f82820685a7933e4fefd9187/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/f85e9846914b1cf7f82820685a7933e4fefd9187/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [S0.3](https://github.com/Reid-Engineered/omnia/blob/f85e9846914b1cf7f82820685a7933e4fefd9187/sim-roadmap.md#s03-spike-ss1-ngspice-worker-isolation--bsd-3-clause-build--needs-human) Spike SS1: `ngspice` worker isolation & BSD-3-Clause build · needs-human
+- [S0.4](https://github.com/Reid-Engineered/omnia/blob/f85e9846914b1cf7f82820685a7933e4fefd9187/sim-roadmap.md#s04-spike-ss2-live-oscilloscope-ring-buffer-overhead--needs-human) Spike SS2: live oscilloscope ring-buffer overhead · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/f85e9846914b1cf7f82820685a7933e4fefd9187/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
@@ -56,6 +56,6 @@ See [Ready to start](Ready-to-start).
 - **2026-12-01** (Application UI) U2.3 done — File actions (UD7, UD8, UG4, UG10, UINV1, UINV7, UINV14, PD8, PTC-unknown-symbol, UTC-open, UTC-open-twice, UTC-open-bad, UTC-open-drop, UTC-save-untitled, UTC-save-cancel, …
 - **2026-12-01** (Simulation) S0.3 needs-human — Completed the headless CPU-only Orion Linux (`i5-7300U`, Arch Linux `7.2.7-arch1-1`, AC `Mains online=1`, `performance` governors across all 4 CPUs, `balooctl6` suspended) …
 - **2026-12-01** (Simulation) S1.5 done — Owner decision 2026-12-01 approved ignoring `RUSTSEC-2024-0436` (`paste` unmaintained, reached transitively through pinned `risc-c` via `faer`/`gemm`/`pulp`/`peroxide`) in `deny.toml` …
-- **2026-12-01** (Circuit context) C1.6 done — implemented all 11 Tier 0 findings of §9.4 (`pin.unconnected`, `net.single_pin`, `label.dangling`, `net.no_pins`, `names.multiple`, `names.case`, `designator.duplicate`, …
+- **2026-12-01** (Circuit context) C1.7 done — implemented `CINV6`/`CB9`/`CK8` allocation proofs in `crates/omnia-circuit/tests/alloc_circuit.rs` and `CB1`–`CB6`/`CB10`/`XD9` benchmarks in `crates/omnia-bench/benches/circuit.rs` (plus …
 
 All entries: [Log](Log).
