@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/0358b6e582c6db9dc5143ff77d5b64f90ae9102b/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/0358b6e582c6db9dc5143ff77d5b64f90ae9102b/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/25aa3e952bc28fc390587c97063b4d9e2e017369/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/25aa3e952bc28fc390587c97063b4d9e2e017369/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -19,28 +19,28 @@ for how work runs.
 | [Simulation](Simulation-roadmap) | 47% | 11 | 0 | 11 | 1 | 0 | Milestone S2: dual-engine differential parity, Wien oscillator, and solver gate |
 | [Parts](Parts-roadmap) | 100% | 14 | 0 | 0 | 0 | 0 | all done |
 | [Circuit context](Circuit-context-roadmap) | 40% | 10 | 0 | 15 | 0 | 0 | Milestone C1: the engine |
-| [Plugins](Plugin-roadmap) | 20% | 5 | 0 | 18 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **67%** | 155 | 0 | 70 | 1 | 4 | |
+| [Plugins](Plugin-roadmap) | 25% | 6 | 0 | 17 | 0 | 1 | Milestone E0: plan, decisions and spikes |
+| **All** | **67%** | 156 | 0 | 69 | 1 | 4 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
 
 ## Blocked
 
-- [S2.1](https://github.com/Reid-Engineered/omnia/blob/0358b6e582c6db9dc5143ff77d5b64f90ae9102b/sim-roadmap.md#s21-full-dual-engine-differential-parity-suite-omnia-sim-tests--blocked-ris-c-noconvergence-names-no-net-or-part-on-the-non-convergent-stc-err-01-circuit-sd13-owner-kept-the-naming-requirement-on-2026-12-03) Full dual-engine differential parity suite (`omnia-sim-tests`) · blocked (`RIS-C` `NoConvergence` names no net or part on the non-convergent `STC-err-01` circuit (`SD13`); owner kept the naming requirement on 2026-12-03)
+- [S2.1](https://github.com/Reid-Engineered/omnia/blob/25aa3e952bc28fc390587c97063b4d9e2e017369/sim-roadmap.md#s21-full-dual-engine-differential-parity-suite-omnia-sim-tests--blocked-ris-c-noconvergence-names-no-net-or-part-on-the-non-convergent-stc-err-01-circuit-sd13-owner-kept-the-naming-requirement-on-2026-12-03) Full dual-engine differential parity suite (`omnia-sim-tests`) · blocked (`RIS-C` `NoConvergence` names no net or part on the non-convergent `STC-err-01` circuit (`SD13`); owner kept the naming requirement on 2026-12-03)
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/0358b6e582c6db9dc5143ff77d5b64f90ae9102b/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/0358b6e582c6db9dc5143ff77d5b64f90ae9102b/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [U1.9](https://github.com/Reid-Engineered/omnia/blob/0358b6e582c6db9dc5143ff77d5b64f90ae9102b/ui-roadmap.md#u19-golden-harness-and-workspace-goldens--needs-human--uh2) Golden harness and workspace goldens · needs-human → UH2
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/0358b6e582c6db9dc5143ff77d5b64f90ae9102b/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/25aa3e952bc28fc390587c97063b4d9e2e017369/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/25aa3e952bc28fc390587c97063b4d9e2e017369/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [U1.9](https://github.com/Reid-Engineered/omnia/blob/25aa3e952bc28fc390587c97063b4d9e2e017369/ui-roadmap.md#u19-golden-harness-and-workspace-goldens--needs-human--uh2) Golden harness and workspace goldens · needs-human → UH2
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/25aa3e952bc28fc390587c97063b4d9e2e017369/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
 None.
 
-## Ready to start (9)
+## Ready to start (8)
 
 See [Ready to start](Ready-to-start).
 
@@ -55,6 +55,6 @@ See [Ready to start](Ready-to-start).
 - **2026-12-03** (Simulation) S2.1 blocker-fix review follow-up (SD3, SD13, PD9) — Added `Rq vcc vee 200k` to all three authored op-amp models, restoring their DC supply path and 120 µA idle current at a 24 V span. Documented …
 - **2026-12-03** (Simulation) S2.1 blocker fixes (S1.1 model and S1.5 adapter lanes) — Reproduced PR #230's 10/13 parity result from `d2f3edd` with pinned Rust 1.98.1 and the local audited `libngspice.dylib`. Replaced the …
 - **2026-12-03** (Simulation) S2.1 blocked — Added the `tests/sim` workspace member `omnia-sim-tests`: a GPUI-free harness (`src/lib.rs`: label-wired fixtures built through public commands and `Catalog`, ERC + probe validation …
-- **2026-12-02** (Agent control) A3.2 review follow-up — corrected request cancellation, progress and idle job scheduling (sections 10.4 and 11.5, D8). The stdio reader routes cancellation to the in-flight tool call's token while …
+- **2026-12-03** (Plugins) E2.1 review fixes — Merged `origin/main` cleanly and addressed the independent review findings on `6d028c7`: (1) fixed `ExtTarget::Created` in …
 
 All entries: [Log](Log).
