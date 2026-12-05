@@ -10,8 +10,7 @@ The Depends line names only tasks that are `done` (a `needs-human` dependency is
 
 | Task | Roadmap | Title | Depends |
 | --- | --- | --- | --- |
-| [U4.3](https://github.com/Reid-Engineered/omnia/blob/2244096a02ccd37b56d56213eceb710db849274f/ui-roadmap.md#u43-small-sizes--todo) | [Application UI](Application-UI-roadmap) | Small sizes | [U1.7](https://github.com/Reid-Engineered/omnia/blob/2244096a02ccd37b56d56213eceb710db849274f/ui-roadmap.md#u17-workspace-layout-tabs-strip-and-docks--done) ✓ |
-| [U4.4](https://github.com/Reid-Engineered/omnia/blob/2244096a02ccd37b56d56213eceb710db849274f/ui-roadmap.md#u44-scale-factors--todo) | [Application UI](Application-UI-roadmap) | Scale factors | [U1.7](https://github.com/Reid-Engineered/omnia/blob/2244096a02ccd37b56d56213eceb710db849274f/ui-roadmap.md#u17-workspace-layout-tabs-strip-and-docks--done) ✓ |
+| [U4.4](https://github.com/Reid-Engineered/omnia/blob/6708cf23d145f90aff484ad807704b008e817686/ui-roadmap.md#u44-scale-factors--todo) | [Application UI](Application-UI-roadmap) | Scale factors | [U1.7](https://github.com/Reid-Engineered/omnia/blob/6708cf23d145f90aff484ad807704b008e817686/ui-roadmap.md#u17-workspace-layout-tabs-strip-and-docks--done) ✓ |
 
 ## Check by hand
 
