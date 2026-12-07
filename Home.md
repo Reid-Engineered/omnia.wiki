@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -27,24 +27,24 @@ left out.
 
 ## Blocked
 
-- [W4.4](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/wiring-roadmap.md#w44-maze-router--blocked-not-needed) Maze router · blocked (not needed)
+- [W4.4](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/wiring-roadmap.md#w44-maze-router--blocked-not-needed) Maze router · blocked (not needed)
 
 ## Needs human
 
-- [W2.3](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
-- [W3.7](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
-- [W4.2](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/wiring-roadmap.md#w42-manual-scenario-validation--needs-human--hw2) Manual scenario validation · needs-human → HW2
-- [A4.1](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/mcp-roadmap.md#a41-app-host-design--needs-human--ha4) App host design · needs-human → HA4
-- [U1.9](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/ui-roadmap.md#u19-golden-harness-and-workspace-goldens--needs-human--uh2-signed-2026-12-05) Golden harness and workspace goldens · needs-human → UH2 (signed 2026-12-05)
-- [U1.10](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
-- [U3.2](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/ui-roadmap.md#u32-theme-switching--needs-human) Theme switching · needs-human
-- [U4.3](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/ui-roadmap.md#u43-small-sizes--needs-human) Small sizes · needs-human
-- [U4.4](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/ui-roadmap.md#u44-scale-factors--needs-human) Scale factors · needs-human
-- [U4.6](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/ui-roadmap.md#u46-home-previews--needs-human) Home previews · needs-human
-- [U5.5](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
-- [S2.3](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/sim-roadmap.md#s23-gate-milestone-s2-dual-engine-parity--orion-solver-bench--needs-human) Gate: Milestone S2 (dual-engine parity & Orion solver bench) · needs-human
-- [C1.8](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/context-roadmap.md#c18-gate-milestone-c1--needs-human--hc2) Gate: milestone C1 · needs-human → HC2
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/716e5fb2b315e39428d05b49fe733ea13e9fc270/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [W2.3](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/wiring-roadmap.md#w23-move-tool-preview-modifier-refusal--needs-human) Move tool: preview, modifier, refusal · needs-human
+- [W3.7](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/wiring-roadmap.md#w37-gate-milestone-w3--needs-human) Gate: milestone W3 · needs-human
+- [W4.2](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/wiring-roadmap.md#w42-manual-scenario-validation--needs-human--hw2) Manual scenario validation · needs-human → HW2
+- [A4.1](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/mcp-roadmap.md#a41-app-host-design--needs-human--ha4) App host design · needs-human → HA4
+- [U1.9](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/ui-roadmap.md#u19-golden-harness-and-workspace-goldens--needs-human--uh2-signed-2026-12-05) Golden harness and workspace goldens · needs-human → UH2 (signed 2026-12-05)
+- [U1.10](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
+- [U3.2](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/ui-roadmap.md#u32-theme-switching--needs-human) Theme switching · needs-human
+- [U4.3](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/ui-roadmap.md#u43-small-sizes--needs-human) Small sizes · needs-human
+- [U4.4](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/ui-roadmap.md#u44-scale-factors--needs-human) Scale factors · needs-human
+- [U4.6](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/ui-roadmap.md#u46-home-previews--needs-human) Home previews · needs-human
+- [U5.5](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
+- [S2.3](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/sim-roadmap.md#s23-gate-milestone-s2-dual-engine-parity--orion-solver-bench--needs-human) Gate: Milestone S2 (dual-engine parity & Orion solver bench) · needs-human
+- [C1.8](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/context-roadmap.md#c18-gate-milestone-c1--needs-human--hc2) Gate: milestone C1 · needs-human → HC2
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/ad9f05738329ba5269fcf1e1c343da547324e56a/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
@@ -56,6 +56,7 @@ See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
+- **2026-12-06** (Wiring) W2.5 todo (pre-gate fix on `fix/W2.5-follow-perf-allocs`; W2.5 status unchanged) — Added `FollowScratch` / `plan_follow_in` (`wiring-plan.md` §10): the boundary, flat affected-run buffers …
 - **2026-12-06** (Wiring) W4.2 needs-human — created the HW2 manual scenario validation checklist, pre-flight guide, and results tabulation template in `docs/measurements/W4.2.md` covering all 41 expanded `MT: yes` scenarios …
 - **2026-12-06** (Wiring) W4.3 done — recorded W2.4's deterministic `bench follow --refusals` (`seed = 42`, `moves = 1000`, non-reference Apple M1 Max macOS diagnostics in `docs/measurements/W2.4.md` and …
 - **2026-12-06** (Wiring) W2.4 done — started under the explicit `2026-12-05` owner waiver past `W2.3` (`needs-human`; `T5.4` is `done`). Implemented `bench follow` (`crates/omnia-bench/src/follow.rs`, `lib.rs`, `main.rs`) in …
@@ -65,6 +66,5 @@ See [Ready to start](Ready-to-start).
 - **2026-12-06** (Application UI) U1.10 needs-human — Milestone U1 gate harness and Orion section 2.1 campaign prepared (`UB1`, `UB2` menus/panels, `UB3` chrome-hover/resize, `UB4`, `UB5`, `UINV2`, `UQ15`, `UQ16`, `B10`, `Q5`), …
 - **2026-12-06** (Application UI) U4.4 needs-human — Scale factors (`UB8`, `UTC-scale`, `UD12`, `UD21`, `UINV1`, `UINV2`, `T7.4`, canvas plan §11). Added `crates/omnia-app/tests/scale.rs` (`harness = false`, registered in …
 - **2026-12-06** (Plugins) E1.4 done — Implemented `omnia plugin verify|pack|install|list|enable|disable|remove` in …
-- **2026-12-05** (Wiring) W2.3 needs-human — Owner granted a dated 2026-12-05 waiver past `W2.3` so direct downstream tasks (`W2.4` and `U5.4`; `W2.5` still waits for `W2.4` to be `done`) may start while `W2.3` remains …
 
 All entries: [Log](Log).
