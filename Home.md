@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/63ebe2a8acdf94f4f9da7831a4901e62b49c668a/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/63ebe2a8acdf94f4f9da7831a4901e62b49c668a/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/271652f15453f903155b2f8d22a5e0737556384c/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/271652f15453f903155b2f8d22a5e0737556384c/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -31,11 +31,11 @@ None.
 
 ## Needs human
 
-- [U1.10](https://github.com/Reid-Engineered/omnia/blob/63ebe2a8acdf94f4f9da7831a4901e62b49c668a/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
-- [U3.8](https://github.com/Reid-Engineered/omnia/blob/63ebe2a8acdf94f4f9da7831a4901e62b49c668a/ui-roadmap.md#u38-gate-milestone-u3--needs-human-orion-2026-12-08-fail-ub1-at-125-and-utc-theme-at-10k) Gate: milestone U3 · needs-human (Orion 2026-12-08: FAIL, UB1 at 125% and UTC-theme at 10k)
-- [U4.7](https://github.com/Reid-Engineered/omnia/blob/63ebe2a8acdf94f4f9da7831a4901e62b49c668a/ui-roadmap.md#u47-gate-milestone-u4--needs-human-orion-run-pending) Gate: milestone U4 · needs-human (Orion run pending)
-- [U5.5](https://github.com/Reid-Engineered/omnia/blob/63ebe2a8acdf94f4f9da7831a4901e62b49c668a/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/63ebe2a8acdf94f4f9da7831a4901e62b49c668a/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [U1.10](https://github.com/Reid-Engineered/omnia/blob/271652f15453f903155b2f8d22a5e0737556384c/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
+- [U3.8](https://github.com/Reid-Engineered/omnia/blob/271652f15453f903155b2f8d22a5e0737556384c/ui-roadmap.md#u38-gate-milestone-u3--needs-human-orion-2026-12-08-fail-ub1-at-125-and-utc-theme-at-10k) Gate: milestone U3 · needs-human (Orion 2026-12-08: FAIL, UB1 at 125% and UTC-theme at 10k)
+- [U4.7](https://github.com/Reid-Engineered/omnia/blob/271652f15453f903155b2f8d22a5e0737556384c/ui-roadmap.md#u47-gate-milestone-u4--needs-human-orion-run-pending) Gate: milestone U4 · needs-human (Orion run pending)
+- [U5.5](https://github.com/Reid-Engineered/omnia/blob/271652f15453f903155b2f8d22a5e0737556384c/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/271652f15453f903155b2f8d22a5e0737556384c/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
