@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/d37a462db128565f92b40228296560df30bd0f34/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/d37a462db128565f92b40228296560df30bd0f34/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/40b9c20fd47d09010e128d6dcd575da04f42cc86/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/40b9c20fd47d09010e128d6dcd575da04f42cc86/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -18,9 +18,9 @@ for how work runs.
 | [Application UI](Application-UI-roadmap) | 88% | 40 | 0 | 2 | 0 | 3 | Milestone U1: the workspace shell |
 | [Simulation](Simulation-roadmap) | 82% | 19 | 0 | 2 | 0 | 2 | Milestone S3: live ERC, Run controls, and virtual instruments in `omnia-app` |
 | [Parts](Parts-roadmap) | 100% | 14 | 0 | 0 | 0 | 0 | all done |
-| [Circuit context](Circuit-context-roadmap) | 40% | 10 | 0 | 14 | 0 | 1 | Milestone C1: the engine |
+| [Circuit context](Circuit-context-roadmap) | 44% | 11 | 0 | 14 | 0 | 0 | Milestone C2: agent surface |
 | [Plugins](Plugin-roadmap) | 33% | 8 | 0 | 15 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **82%** | 189 | 0 | 33 | 0 | 7 | |
+| **All** | **82%** | 190 | 0 | 33 | 0 | 6 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,19 +31,18 @@ None.
 
 ## Needs human
 
-- [U1.10](https://github.com/Reid-Engineered/omnia/blob/d37a462db128565f92b40228296560df30bd0f34/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
-- [U3.8](https://github.com/Reid-Engineered/omnia/blob/d37a462db128565f92b40228296560df30bd0f34/ui-roadmap.md#u38-gate-milestone-u3--needs-human-orion-run-pending) Gate: milestone U3 · needs-human (Orion run pending)
-- [U5.5](https://github.com/Reid-Engineered/omnia/blob/d37a462db128565f92b40228296560df30bd0f34/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
-- [S3.3](https://github.com/Reid-Engineered/omnia/blob/d37a462db128565f92b40228296560df30bd0f34/sim-roadmap.md#s33-floating-oscilloscope-xsc1--needs-human-windows-golden-capture-pending) Floating Oscilloscope (`XSC1`) · needs-human (Windows golden capture pending)
-- [S3.4](https://github.com/Reid-Engineered/omnia/blob/d37a462db128565f92b40228296560df30bd0f34/sim-roadmap.md#s34-floating-multimeter-xmm1-and-bode-plotter-xbp1--needs-human) Floating Multimeter (`XMM1`) and Bode Plotter (`XBP1`) · needs-human
-- [C1.8](https://github.com/Reid-Engineered/omnia/blob/d37a462db128565f92b40228296560df30bd0f34/context-roadmap.md#c18-gate-milestone-c1--needs-human--hc2) Gate: milestone C1 · needs-human → HC2
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/d37a462db128565f92b40228296560df30bd0f34/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [U1.10](https://github.com/Reid-Engineered/omnia/blob/40b9c20fd47d09010e128d6dcd575da04f42cc86/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
+- [U3.8](https://github.com/Reid-Engineered/omnia/blob/40b9c20fd47d09010e128d6dcd575da04f42cc86/ui-roadmap.md#u38-gate-milestone-u3--needs-human-orion-run-pending) Gate: milestone U3 · needs-human (Orion run pending)
+- [U5.5](https://github.com/Reid-Engineered/omnia/blob/40b9c20fd47d09010e128d6dcd575da04f42cc86/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
+- [S3.3](https://github.com/Reid-Engineered/omnia/blob/40b9c20fd47d09010e128d6dcd575da04f42cc86/sim-roadmap.md#s33-floating-oscilloscope-xsc1--needs-human-windows-golden-capture-pending) Floating Oscilloscope (`XSC1`) · needs-human (Windows golden capture pending)
+- [S3.4](https://github.com/Reid-Engineered/omnia/blob/40b9c20fd47d09010e128d6dcd575da04f42cc86/sim-roadmap.md#s34-floating-multimeter-xmm1-and-bode-plotter-xbp1--needs-human) Floating Multimeter (`XMM1`) and Bode Plotter (`XBP1`) · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/40b9c20fd47d09010e128d6dcd575da04f42cc86/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
 None.
 
-## Ready to start (0)
+## Ready to start (1)
 
 See [Ready to start](Ready-to-start).
 
