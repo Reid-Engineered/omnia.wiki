@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -14,13 +14,13 @@ for how work runs.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [Canvas](Canvas-roadmap) | 100% | 48 | 0 | 0 | 0 | 0 | all done |
 | [Wiring](Wiring-roadmap) | 100% | 24 | 0 | 0 | 0 | 0 | all done |
-| [Agent control](Agent-control-roadmap) | 96% | 25 | 0 | 1 | 0 | 0 | Milestone A4: app-hosted mode |
+| [Agent control](Agent-control-roadmap) | 96% | 25 | 0 | 0 | 0 | 1 | Milestone A4: app-hosted mode |
 | [Application UI](Application-UI-roadmap) | 75% | 34 | 0 | 3 | 0 | 8 | Milestone U1: the workspace shell |
 | [Simulation](Simulation-roadmap) | 69% | 16 | 0 | 6 | 0 | 1 | Milestone S3: live ERC, Run controls, and virtual instruments in `omnia-app` |
 | [Parts](Parts-roadmap) | 100% | 14 | 0 | 0 | 0 | 0 | all done |
 | [Circuit context](Circuit-context-roadmap) | 40% | 10 | 0 | 14 | 0 | 1 | Milestone C1: the engine |
 | [Plugins](Plugin-roadmap) | 33% | 8 | 0 | 15 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **78%** | 179 | 0 | 39 | 0 | 11 | |
+| **All** | **78%** | 179 | 0 | 38 | 0 | 12 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,28 +31,30 @@ None.
 
 ## Needs human
 
-- [U1.9](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/ui-roadmap.md#u19-golden-harness-and-workspace-goldens--needs-human--uh2-signed-2026-12-05) Golden harness and workspace goldens · needs-human → UH2 (signed 2026-12-05)
-- [U1.10](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
-- [U3.2](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/ui-roadmap.md#u32-theme-switching--needs-human) Theme switching · needs-human
-- [U3.7](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/ui-roadmap.md#u37-home-and-first-boot-goldens--needs-human--uh3) Home and First boot goldens · needs-human → UH3
-- [U4.3](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/ui-roadmap.md#u43-small-sizes--needs-human) Small sizes · needs-human
-- [U4.4](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/ui-roadmap.md#u44-scale-factors--needs-human) Scale factors · needs-human
-- [U4.6](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/ui-roadmap.md#u46-home-previews--needs-human) Home previews · needs-human
-- [U5.5](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
-- [S4.2](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/sim-roadmap.md#s42-bundled-ngspice-distribution-packaging--final-licence-audit--needs-human-hs2) Bundled `ngspice` distribution packaging & final licence audit · needs-human (HS2)
-- [C1.8](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/context-roadmap.md#c18-gate-milestone-c1--needs-human--hc2) Gate: milestone C1 · needs-human → HC2
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/0a09b959ae9420b3c6d4825931cb17be17bb7dbe/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [A4.5](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/mcp-roadmap.md#a45-gate-milestone-a4--needs-human--ha5) Gate: milestone A4 · needs-human → HA5
+- [U1.9](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/ui-roadmap.md#u19-golden-harness-and-workspace-goldens--needs-human--uh2-signed-2026-12-05) Golden harness and workspace goldens · needs-human → UH2 (signed 2026-12-05)
+- [U1.10](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
+- [U3.2](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/ui-roadmap.md#u32-theme-switching--needs-human) Theme switching · needs-human
+- [U3.7](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/ui-roadmap.md#u37-home-and-first-boot-goldens--needs-human--uh3) Home and First boot goldens · needs-human → UH3
+- [U4.3](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/ui-roadmap.md#u43-small-sizes--needs-human) Small sizes · needs-human
+- [U4.4](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/ui-roadmap.md#u44-scale-factors--needs-human) Scale factors · needs-human
+- [U4.6](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/ui-roadmap.md#u46-home-previews--needs-human) Home previews · needs-human
+- [U5.5](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
+- [S4.2](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/sim-roadmap.md#s42-bundled-ngspice-distribution-packaging--final-licence-audit--needs-human-hs2) Bundled `ngspice` distribution packaging & final licence audit · needs-human (HS2)
+- [C1.8](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/context-roadmap.md#c18-gate-milestone-c1--needs-human--hc2) Gate: milestone C1 · needs-human → HC2
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/02e71a4fdae12ed40821a168c6c5f478635dbfca/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
 None.
 
-## Ready to start (4)
+## Ready to start (3)
 
 See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
+- **2026-12-08** (Agent control) A4.5 needs-human — Implemented the `--agent-load` option of `bench run` (`crates/omnia-bench/src/agent_load.rs`, wired in `lib.rs`, `harness.rs`, `main.rs`; moved in-workspace `omnia-agent` from …
 - **2026-12-08** (Agent control) A4.3 done — Captured and committed the 12 Windows golden baseline PNGs under `tests/golden/shell/agent-approval-{,tier3-}{graphite,gray}-{100,125,150}.png` (`1440×900`, `1800×1125`, `2160×1350`) on a …
 - **2026-12-08** (Agent control) A4.4 done — Merged `origin/main` (PR #282 `A4.3`) and wired `A4.3` app-mode approval and preview ghosts with the `A4.4` local channel bridge ( …
 - **2026-12-08** (Agent control) A4.3 needs-human — Addressed all 6 Major and 5 Minor findings from PR #282 independent review (`approval.rs`, `agent_host.rs`, `agent_approval_golden.rs`). (1) Major 1 (`AINV13`): Phase-1 entrypoints …
@@ -62,6 +64,5 @@ See [Ready to start](Ready-to-start).
 - **2026-12-07** (Wiring) W4.5 needs-human — wrote the final wiring report in `docs/wiring-report.md` consolidating certified Orion results from `W2.5` (`ff24e25`: `WB1` `0.025 ms`, `WB2` `0.735 ms`, `WB3` `1.846 ms`, `WB4` …
 - **2026-12-07** (Wiring) W3.7 done — all Milestone W3 gate requirements pass on Orion. W2.5 certified the Orion table (WB1–WB4, WB7, T2.7 and 10× WINV on `ff24e25`) and W3.7 recorded passing WB6, T2.7 and 10× WINV on …
 - **2026-12-07** (Agent control) A4.4 done — Addressed PR #280 review findings (all 8 Major + 5 Minor items) and Windows CI feedback (`0fd4652` follow-up). (1) `agent_ipc.rs`: `AsyncQueue::close()` now drains queued `UiCommand` …
-- **2026-12-07** (Agent control) A4.4 done — Implemented the fail-closed local channel bridge between `omnia-app` (`crates/omnia-app/src/agent_ipc.rs`) and `omnia-cli` (`crates/omnia-cli/src/bridge.rs`), with minimal wiring in …
 
 All entries: [Log](Log).
