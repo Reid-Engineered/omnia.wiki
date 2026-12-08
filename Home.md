@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -16,11 +16,11 @@ for how work runs.
 | [Wiring](Wiring-roadmap) | 100% | 24 | 0 | 0 | 0 | 0 | all done |
 | [Agent control](Agent-control-roadmap) | 88% | 23 | 0 | 2 | 0 | 1 | Milestone A4: app-hosted mode |
 | [Application UI](Application-UI-roadmap) | 75% | 34 | 0 | 3 | 0 | 8 | Milestone U1: the workspace shell |
-| [Simulation](Simulation-roadmap) | 65% | 15 | 0 | 7 | 0 | 1 | Milestone S3: live ERC, Run controls, and virtual instruments in `omnia-app` |
+| [Simulation](Simulation-roadmap) | 69% | 16 | 0 | 6 | 0 | 1 | Milestone S3: live ERC, Run controls, and virtual instruments in `omnia-app` |
 | [Parts](Parts-roadmap) | 100% | 14 | 0 | 0 | 0 | 0 | all done |
 | [Circuit context](Circuit-context-roadmap) | 40% | 10 | 0 | 14 | 0 | 1 | Milestone C1: the engine |
 | [Plugins](Plugin-roadmap) | 33% | 8 | 0 | 15 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **76%** | 176 | 0 | 41 | 0 | 12 | |
+| **All** | **77%** | 177 | 0 | 40 | 0 | 12 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,24 +31,24 @@ None.
 
 ## Needs human
 
-- [A4.3](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/mcp-roadmap.md#a43-agent-ghosts-and-approval-dialog--needs-human) Agent ghosts and approval dialog · needs-human
-- [U1.9](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/ui-roadmap.md#u19-golden-harness-and-workspace-goldens--needs-human--uh2-signed-2026-12-05) Golden harness and workspace goldens · needs-human → UH2 (signed 2026-12-05)
-- [U1.10](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
-- [U3.2](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/ui-roadmap.md#u32-theme-switching--needs-human) Theme switching · needs-human
-- [U3.7](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/ui-roadmap.md#u37-home-and-first-boot-goldens--needs-human--uh3) Home and First boot goldens · needs-human → UH3
-- [U4.3](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/ui-roadmap.md#u43-small-sizes--needs-human) Small sizes · needs-human
-- [U4.4](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/ui-roadmap.md#u44-scale-factors--needs-human) Scale factors · needs-human
-- [U4.6](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/ui-roadmap.md#u46-home-previews--needs-human) Home previews · needs-human
-- [U5.5](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
-- [S4.2](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/sim-roadmap.md#s42-bundled-ngspice-distribution-packaging--final-licence-audit--needs-human-hs2) Bundled `ngspice` distribution packaging & final licence audit · needs-human (HS2)
-- [C1.8](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/context-roadmap.md#c18-gate-milestone-c1--needs-human--hc2) Gate: milestone C1 · needs-human → HC2
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/42068c9ceb3c47756d26de63bc0236ff1bfd6001/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [A4.3](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/mcp-roadmap.md#a43-agent-ghosts-and-approval-dialog--needs-human) Agent ghosts and approval dialog · needs-human
+- [U1.9](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/ui-roadmap.md#u19-golden-harness-and-workspace-goldens--needs-human--uh2-signed-2026-12-05) Golden harness and workspace goldens · needs-human → UH2 (signed 2026-12-05)
+- [U1.10](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
+- [U3.2](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/ui-roadmap.md#u32-theme-switching--needs-human) Theme switching · needs-human
+- [U3.7](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/ui-roadmap.md#u37-home-and-first-boot-goldens--needs-human--uh3) Home and First boot goldens · needs-human → UH3
+- [U4.3](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/ui-roadmap.md#u43-small-sizes--needs-human) Small sizes · needs-human
+- [U4.4](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/ui-roadmap.md#u44-scale-factors--needs-human) Scale factors · needs-human
+- [U4.6](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/ui-roadmap.md#u46-home-previews--needs-human) Home previews · needs-human
+- [U5.5](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
+- [S4.2](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/sim-roadmap.md#s42-bundled-ngspice-distribution-packaging--final-licence-audit--needs-human-hs2) Bundled `ngspice` distribution packaging & final licence audit · needs-human (HS2)
+- [C1.8](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/context-roadmap.md#c18-gate-milestone-c1--needs-human--hc2) Gate: milestone C1 · needs-human → HC2
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/a2c80bd704a3ea2fc602e1f4600c6f279fd46b36/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
 None.
 
-## Ready to start (2)
+## Ready to start (4)
 
 See [Ready to start](Ready-to-start).
 
