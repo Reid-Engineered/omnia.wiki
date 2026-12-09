@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/7dbe1f92421c42714dcd349e3a6f705c22d20ab8/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/7dbe1f92421c42714dcd349e3a6f705c22d20ab8/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/de152c1de68c48ea1c8484284b0be1c2493c7d1b/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/de152c1de68c48ea1c8484284b0be1c2493c7d1b/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -16,11 +16,11 @@ for how work runs.
 | [Wiring](Wiring-roadmap) | 100% | 24 | 0 | 0 | 0 | 0 | all done |
 | [Agent control](Agent-control-roadmap) | 100% | 26 | 0 | 0 | 0 | 0 | all done |
 | [Application UI](Application-UI-roadmap) | 88% | 40 | 0 | 1 | 0 | 4 | Milestone U1: the workspace shell |
-| [Simulation](Simulation-roadmap) | 91% | 21 | 0 | 1 | 0 | 1 | Milestone S3: live ERC, Run controls, and virtual instruments in `omnia-app` |
+| [Simulation](Simulation-roadmap) | 95% | 22 | 0 | 1 | 0 | 0 | Milestone S4: agent simulation tools, bundling, and final Orion gate |
 | [Parts](Parts-roadmap) | 100% | 14 | 0 | 0 | 0 | 0 | all done |
 | [Circuit context](Circuit-context-roadmap) | 44% | 11 | 0 | 14 | 0 | 0 | Milestone C2: agent surface |
 | [Plugins](Plugin-roadmap) | 33% | 8 | 0 | 15 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **83%** | 192 | 0 | 31 | 0 | 6 | |
+| **All** | **84%** | 193 | 0 | 31 | 0 | 5 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,18 +31,17 @@ None.
 
 ## Needs human
 
-- [U1.10](https://github.com/Reid-Engineered/omnia/blob/7dbe1f92421c42714dcd349e3a6f705c22d20ab8/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
-- [U3.8](https://github.com/Reid-Engineered/omnia/blob/7dbe1f92421c42714dcd349e3a6f705c22d20ab8/ui-roadmap.md#u38-gate-milestone-u3--needs-human-orion-2026-12-08-fail-ub1-at-125-and-utc-theme-at-10k) Gate: milestone U3 · needs-human (Orion 2026-12-08: FAIL, UB1 at 125% and UTC-theme at 10k)
-- [U4.7](https://github.com/Reid-Engineered/omnia/blob/7dbe1f92421c42714dcd349e3a6f705c22d20ab8/ui-roadmap.md#u47-gate-milestone-u4--needs-human-orion-2026-12-08-fail-ub2-dialogs-at-100) Gate: milestone U4 · needs-human (Orion 2026-12-08: FAIL, UB2 dialogs at 100%)
-- [U5.5](https://github.com/Reid-Engineered/omnia/blob/7dbe1f92421c42714dcd349e3a6f705c22d20ab8/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
-- [S3.6](https://github.com/Reid-Engineered/omnia/blob/7dbe1f92421c42714dcd349e3a6f705c22d20ab8/sim-roadmap.md#s36-gate-milestone-s3-live-wien-oscillator--instruments-check--needs-human--hs3) Gate: Milestone S3 (live Wien oscillator & instruments check) · needs-human → HS3
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/7dbe1f92421c42714dcd349e3a6f705c22d20ab8/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [U1.10](https://github.com/Reid-Engineered/omnia/blob/de152c1de68c48ea1c8484284b0be1c2493c7d1b/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
+- [U3.8](https://github.com/Reid-Engineered/omnia/blob/de152c1de68c48ea1c8484284b0be1c2493c7d1b/ui-roadmap.md#u38-gate-milestone-u3--needs-human-orion-2026-12-08-fail-ub1-at-125-and-utc-theme-at-10k) Gate: milestone U3 · needs-human (Orion 2026-12-08: FAIL, UB1 at 125% and UTC-theme at 10k)
+- [U4.7](https://github.com/Reid-Engineered/omnia/blob/de152c1de68c48ea1c8484284b0be1c2493c7d1b/ui-roadmap.md#u47-gate-milestone-u4--needs-human-orion-2026-12-08-fail-ub2-dialogs-at-100) Gate: milestone U4 · needs-human (Orion 2026-12-08: FAIL, UB2 dialogs at 100%)
+- [U5.5](https://github.com/Reid-Engineered/omnia/blob/de152c1de68c48ea1c8484284b0be1c2493c7d1b/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/de152c1de68c48ea1c8484284b0be1c2493c7d1b/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
 None.
 
-## Ready to start (1)
+## Ready to start (2)
 
 See [Ready to start](Ready-to-start).
 
