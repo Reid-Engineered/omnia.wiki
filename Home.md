@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/a99e630c38312b4dc6877ca701c542c7e2a1d9f2/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/a99e630c38312b4dc6877ca701c542c7e2a1d9f2/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/38464ef7e07bec3c1bf42bdf22fb822a2f9098a1/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/38464ef7e07bec3c1bf42bdf22fb822a2f9098a1/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -31,11 +31,11 @@ None.
 
 ## Needs human
 
-- [U1.10](https://github.com/Reid-Engineered/omnia/blob/a99e630c38312b4dc6877ca701c542c7e2a1d9f2/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
-- [U3.8](https://github.com/Reid-Engineered/omnia/blob/a99e630c38312b4dc6877ca701c542c7e2a1d9f2/ui-roadmap.md#u38-gate-milestone-u3--needs-human-orion-2026-12-08-fail-ub1-at-125-and-utc-theme-at-10k) Gate: milestone U3 · needs-human (Orion 2026-12-08: FAIL, UB1 at 125% and UTC-theme at 10k)
-- [U4.7](https://github.com/Reid-Engineered/omnia/blob/a99e630c38312b4dc6877ca701c542c7e2a1d9f2/ui-roadmap.md#u47-gate-milestone-u4--needs-human-orion-2026-12-08-fail-ub2-dialogs-at-100) Gate: milestone U4 · needs-human (Orion 2026-12-08: FAIL, UB2 dialogs at 100%)
-- [U5.5](https://github.com/Reid-Engineered/omnia/blob/a99e630c38312b4dc6877ca701c542c7e2a1d9f2/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/a99e630c38312b4dc6877ca701c542c7e2a1d9f2/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [U1.10](https://github.com/Reid-Engineered/omnia/blob/38464ef7e07bec3c1bf42bdf22fb822a2f9098a1/ui-roadmap.md#u110-gate-milestone-u1--needs-human) Gate: milestone U1 · needs-human
+- [U3.8](https://github.com/Reid-Engineered/omnia/blob/38464ef7e07bec3c1bf42bdf22fb822a2f9098a1/ui-roadmap.md#u38-gate-milestone-u3--needs-human-orion-2026-12-08-fail-ub1-at-125-and-utc-theme-at-10k) Gate: milestone U3 · needs-human (Orion 2026-12-08: FAIL, UB1 at 125% and UTC-theme at 10k)
+- [U4.7](https://github.com/Reid-Engineered/omnia/blob/38464ef7e07bec3c1bf42bdf22fb822a2f9098a1/ui-roadmap.md#u47-gate-milestone-u4--needs-human-orion-2026-12-08-fail-ub2-dialogs-at-100) Gate: milestone U4 · needs-human (Orion 2026-12-08: FAIL, UB2 dialogs at 100%)
+- [U5.5](https://github.com/Reid-Engineered/omnia/blob/38464ef7e07bec3c1bf42bdf22fb822a2f9098a1/ui-roadmap.md#u55-instrument-content--needs-human) Instrument content · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/38464ef7e07bec3c1bf42bdf22fb822a2f9098a1/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
@@ -47,6 +47,7 @@ See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
+- **2026-12-11** (Application UI) UK4 done (no roadmap task; `UK4`, `UD17`, `SD4`, `UINV1`) — Right strip limited to the three sheet instruments with dedicated SVGs (PR #318). Follow-up needed, not done here (macOS cannot render …
 - **2026-12-09** (Application UI) U5.5 needs-human — Full-shell animated-instrument Orion gate harness (`T7.3` + `U4.1`, `UB3`, `UB4`, `B4`, `B5`, `B8`, `B9`, `B10`, `INV11`, `UINV2`, `UG19`, `UK10`, `Q5`). Added …
 - **2026-12-09** (Application UI) U1.10 needs-human — Readiness audit and campaign preflight fixes on `main` (`UB2` menus/panels, `UB3` chrome-hover/resize, `UB4` idle `--shell`, `UB5` `run --shell pan|zoom`, `B10`, `Q5`, `U1.10.md` …
 - **2026-12-09** (Simulation) S4.4 done — Owner signed off `HS4` (`S4.4`) on 2026-12-09, accepting the archived `0dd4970` Orion certification results (`docs/measurements/S4.4/orion-2026-12-08/`, `200/200` Phase A, `120/120` Phase …
@@ -56,6 +57,5 @@ See [Ready to start](Ready-to-start).
 - **2026-12-08** (Agent control) A4.4 done — Merged `origin/main` (PR #282 `A4.3`) and wired `A4.3` app-mode approval and preview ghosts with the `A4.4` local channel bridge ( …
 - **2026-12-08** (Agent control) A4.3 needs-human — Addressed all 6 Major and 5 Minor findings from PR #282 independent review (`approval.rs`, `agent_host.rs`, `agent_approval_golden.rs`). (1) Major 1 (`AINV13`): Phase-1 entrypoints …
 - **2026-12-08** (Agent control) A4.3 needs-human — Implemented agent preview ghosts (`crates/omnia-canvas/src/overlay/agent.rs`) and interactive in-app approval dialog and tier coordinator (`crates/omnia-app/src/approval.rs`) per …
-- **2026-12-08** (Application UI) U4.7 needs-human — Orion reference runs of `docs/measurements/U4.7/run.sh` (KDE indexer suspended for each; evidence in `docs/measurements/U4.7/orion-2026-12-08/`). Attempt 1 (`main` at `19eca39`) …
 
 All entries: [Log](Log).
