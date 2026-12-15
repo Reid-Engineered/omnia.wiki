@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/cbb8c5cb20e05b71a6b0e2fa087703235b6cf367/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/cbb8c5cb20e05b71a6b0e2fa087703235b6cf367/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/10b8764eb2d4cde55b122ddda418364e4f4f14f9/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/10b8764eb2d4cde55b122ddda418364e4f4f14f9/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -31,7 +31,7 @@ None.
 
 ## Needs human
 
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/cbb8c5cb20e05b71a6b0e2fa087703235b6cf367/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/10b8764eb2d4cde55b122ddda418364e4f4f14f9/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
@@ -43,6 +43,7 @@ See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
+- **2026-12-15** (Application UI) U6.4 done — Follow-up to the independent review of `#345` by Gemini 4 Neon (UD5, UINV13). That review found three blockers at `18066175`; `69f58d4e` fixed the model browser panic, and this change …
 - **2026-12-15** (Application UI) U6.4 done — Fixed desktop visual differences against `design/omnia-component-wizard.figcraft` across both Gray and Graphite themes (UK3, UD5, UINV1, UINV11, UINV12, UINV13, PQ3, PD5, UQ18–UQ21). The …
 - **2026-12-15** (Application UI) U6.4 blocked (desktop visual differences) — Completed native macOS comparison of the 24 FigCraft reference frames (12 per theme) on implementation `e8d0378f` (UD5, UINV13, UQ18–UQ21). Exercised both …
 - **2026-12-15** (Application UI) U6.4 blocked (desktop visual comparison outstanding) — Implemented the component wizard to the merged study (UK3, UD3, UD5, UD12, UD17, UINV12, UINV13, PD2, PD4, PD5, PK3, PK10, PD10, UQ18–UQ21). …
@@ -52,6 +53,5 @@ See [Ready to start](Ready-to-start).
 - **2026-12-14** (Application UI) U6.3 done — Review fixes after the independent review by Claude Sonnet 5.5 (UK3, UD14, UD17, UINV2). Opening or closing a dropdown now resets its list state: a fresh `ScrollHandle` (the old one kept …
 - **2026-12-14** (Application UI) U6.3 done — Part dropdowns, concept E (`docs/omnia-5-review.md` item 7, UK3, UD14, UD17, UINV10). `SYMBOL_CATALOG` is now `CatalogPart` rows with a group and a short description, in display order …
 - **2026-12-14** (Application UI) U6.2 done — ERC issues popover (`docs/omnia-5-review.md` item 3, UK6, UD12, UD18, UINV12). `ErcBar` is now a pill with its own `UINV12` stop (`tab_order::STATUS_ERC` = 80 100) that opens …
-- **2026-12-14** (Application UI) U6.1 done — Concept B placement glyphs (`docs/omnia-5-review.md` item 6, UK3, UD17). The twelve `place-*.svg` files are the `Toolbar 22` vectors of `design/omnia-5-toolbar.figcraft` scaled by 20/22 …
 
 All entries: [Log](Log).
