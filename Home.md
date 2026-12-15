@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/0e5daaf6c3a25af7ea1f34f7793b083129eab3c3/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/0e5daaf6c3a25af7ea1f34f7793b083129eab3c3/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/ef59f3ef9f369d4eecd74fe4939531711eb2962c/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/ef59f3ef9f369d4eecd74fe4939531711eb2962c/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -15,12 +15,12 @@ for how work runs.
 | [Canvas](Canvas-roadmap) | 100% | 48 | 0 | 0 | 0 | 0 | all done |
 | [Wiring](Wiring-roadmap) | 100% | 26 | 0 | 0 | 0 | 0 | all done |
 | [Agent control](Agent-control-roadmap) | 100% | 26 | 0 | 0 | 0 | 0 | all done |
-| [Application UI](Application-UI-roadmap) | 100% | 46 | 0 | 0 | 0 | 0 | all done |
+| [Application UI](Application-UI-roadmap) | 100% | 47 | 0 | 0 | 0 | 0 | all done |
 | [Simulation](Simulation-roadmap) | 100% | 23 | 0 | 0 | 0 | 0 | all done |
 | [Parts](Parts-roadmap) | 100% | 14 | 0 | 0 | 0 | 0 | all done |
 | [Circuit context](Circuit-context-roadmap) | 52% | 13 | 0 | 12 | 0 | 0 | Milestone C2: agent surface |
 | [Plugins](Plugin-roadmap) | 33% | 8 | 0 | 15 | 0 | 1 | Milestone E0: plan, decisions and spikes |
-| **All** | **87%** | 204 | 0 | 27 | 0 | 1 | |
+| **All** | **87%** | 205 | 0 | 27 | 0 | 1 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -31,7 +31,7 @@ None.
 
 ## Needs human
 
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/0e5daaf6c3a25af7ea1f34f7793b083129eab3c3/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/ef59f3ef9f369d4eecd74fe4939531711eb2962c/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
@@ -43,6 +43,7 @@ See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
+- **2026-12-14** (Application UI) U6.2 done — ERC issues popover (`docs/omnia-5-review.md` item 3, UK6, UD12, UD18, UINV12). `ErcBar` is now a pill with its own `UINV12` stop (`tab_order::STATUS_ERC` = 80 100) that opens …
 - **2026-12-14** (Application UI) U6.1 done — Concept B placement glyphs (`docs/omnia-5-review.md` item 6, UK3, UD17). The twelve `place-*.svg` files are the `Toolbar 22` vectors of `design/omnia-5-toolbar.figcraft` scaled by 20/22 …
 - **2026-12-14** (Application UI) U5.6 done (`UH4` signed 2026-12-14) — Owner confirmed running and approving the Windows `UB8` golden pass and signed off `UH4` (`docs/ui-report.md`, including §6 items 1–3: …
 - **2026-12-14** (Application UI) U5.6 needs-human — Prepared the final UI gate harness and one-command campaigns for `UB1`–`UB10`, `UINV1`–`UINV14`, `UTC-*` and `UB8`/`RC3` goldens (`task/U5.6-ui-report`, branched from `origin/main` …
@@ -52,6 +53,5 @@ See [Ready to start](Ready-to-start).
 - **2026-12-13** (Circuit context) C2.1 done — implemented the composite `context` operation (`CD9`, `CK10`–`CK15`, `mcp-plan.md` §9) in `crates/omnia-agent`: added `src/schema/context.rs` (`ContextArgs`, `ContextViewSpec`, …
 - **2026-12-12** (Application UI) U1.10 done (`UB1`–`UB5`, `UD1`, `UD17`, `UQ15`, `UQ16`) — Fixed UB1 startup on `fix/u1-10-ub1-shell-share`: background prewarm of four chrome font faces and fullscreen bench decoration parity with …
 - **2026-12-12** (Application UI) UQ17 amended (owner decision, no roadmap task; `UQ17`, `UD12`, `UK3`, `UK4`, `UB8`) — Owner reopened the 2026-12-11 visual freeze for the Test Run 1 fixes: PRs #325 (source inspector grouping), #326 …
-- **2026-12-12** (Application UI) U1.10 needs-human — Orion §2.1 reference run (`main` at `b6ec171b`; same Orion hardware/session/binary `3db04982…786032d`; `docs/measurements/U1.10/orion-2026-12-12/`): **FAIL** solely on …
 
 All entries: [Log](Log).
