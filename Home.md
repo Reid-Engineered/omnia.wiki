@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/194e3531fcd24bedbbdbaaa26e5cead2b9e2c55c/ROADMAP.md) for
-product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/194e3531fcd24bedbbdbaaa26e5cead2b9e2c55c/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/35d29d739ebebe69427b590816cbbef3c19dec54/ROADMAP.md) for
+product stages and the `*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/35d29d739ebebe69427b590816cbbef3c19dec54/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -31,7 +31,7 @@ None.
 
 ## Needs human
 
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/194e3531fcd24bedbbdbaaa26e5cead2b9e2c55c/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/35d29d739ebebe69427b590816cbbef3c19dec54/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
