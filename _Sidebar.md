@@ -10,6 +10,7 @@
 - [Parts](Parts-roadmap)
 - [Circuit context](Circuit-context-roadmap)
 - [Plugins](Plugin-roadmap)
+- [MCU support](MCU-roadmap)
 
 **Views**
 
