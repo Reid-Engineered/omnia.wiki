@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/a3676c09c5582e1528a59778b0f55de1972c958f/ROADMAP.md) for
-product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/a3676c09c5582e1528a59778b0f55de1972c958f/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/50d94e8c07c67298217f7aee0ec9faf053068acb/ROADMAP.md) for
+product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/50d94e8c07c67298217f7aee0ec9faf053068acb/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -32,9 +32,9 @@ None.
 
 ## Needs human
 
-- [C3.3](https://github.com/Reid-Engineered/omnia/blob/a3676c09c5582e1528a59778b0f55de1972c958f/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/a3676c09c5582e1528a59778b0f55de1972c958f/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
-- [MC0.2](https://github.com/Reid-Engineered/omnia/blob/a3676c09c5582e1528a59778b0f55de1972c958f/docs/plans/mcu-roadmap.md#mc02-compare-avr-implementations-and-review-the-scope--needs-human--hf1) Compare AVR implementations and review the scope · needs-human → HF1
+- [C3.3](https://github.com/Reid-Engineered/omnia/blob/50d94e8c07c67298217f7aee0ec9faf053068acb/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/50d94e8c07c67298217f7aee0ec9faf053068acb/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [MC0.2](https://github.com/Reid-Engineered/omnia/blob/50d94e8c07c67298217f7aee0ec9faf053068acb/docs/plans/mcu-roadmap.md#mc02-compare-avr-implementations-and-review-the-scope--needs-human--hf1) Compare AVR implementations and review the scope · needs-human → HF1
 
 ## In progress
 
