@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/7af19c31d6d86855a0fd92800500e6f7426c88dc/ROADMAP.md) for
-product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/7af19c31d6d86855a0fd92800500e6f7426c88dc/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/f828c2bc191ae2ff8df26b2adca9e0546d980943/ROADMAP.md) for
+product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/f828c2bc191ae2ff8df26b2adca9e0546d980943/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -18,10 +18,10 @@ for how work runs.
 | [Application UI](Application-UI-roadmap) | 90% | 49 | 0 | 4 | 0 | 1 | Milestone U5: integration and final report |
 | [Simulation](Simulation-roadmap) | 96% | 25 | 0 | 0 | 0 | 1 | Milestone S5: multimeter measurement modes & instrument UX |
 | [Parts](Parts-roadmap) | 100% | 14 | 0 | 0 | 0 | 0 | all done |
-| [Circuit context](Circuit-context-roadmap) | 76% | 19 | 0 | 5 | 0 | 1 | Milestone C2: agent surface |
+| [Circuit context](Circuit-context-roadmap) | 76% | 19 | 0 | 4 | 0 | 2 | Milestone C2: agent surface |
 | [Plugins](Plugin-roadmap) | 33% | 8 | 0 | 15 | 0 | 1 | Milestone E0: plan, decisions and spikes |
 | [MCU support](MCU-roadmap) | 6% | 1 | 0 | 13 | 0 | 1 | Milestone MC0 — Establish feasibility |
-| **All** | **83%** | 218 | 0 | 38 | 0 | 5 | |
+| **All** | **83%** | 218 | 0 | 37 | 0 | 6 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -32,11 +32,12 @@ None.
 
 ## Needs human
 
-- [U6.5](https://github.com/Reid-Engineered/omnia/blob/7af19c31d6d86855a0fd92800500e6f7426c88dc/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
-- [S5.3](https://github.com/Reid-Engineered/omnia/blob/7af19c31d6d86855a0fd92800500e6f7426c88dc/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
-- [C3.3](https://github.com/Reid-Engineered/omnia/blob/7af19c31d6d86855a0fd92800500e6f7426c88dc/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/7af19c31d6d86855a0fd92800500e6f7426c88dc/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
-- [MC0.2](https://github.com/Reid-Engineered/omnia/blob/7af19c31d6d86855a0fd92800500e6f7426c88dc/docs/plans/mcu-roadmap.md#mc02-compare-avr-implementations-and-review-the-scope--needs-human--hf1) Compare AVR implementations and review the scope · needs-human → HF1
+- [U6.5](https://github.com/Reid-Engineered/omnia/blob/f828c2bc191ae2ff8df26b2adca9e0546d980943/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
+- [S5.3](https://github.com/Reid-Engineered/omnia/blob/f828c2bc191ae2ff8df26b2adca9e0546d980943/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
+- [C3.3](https://github.com/Reid-Engineered/omnia/blob/f828c2bc191ae2ff8df26b2adca9e0546d980943/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
+- [C5.2](https://github.com/Reid-Engineered/omnia/blob/f828c2bc191ae2ff8df26b2adca9e0546d980943/docs/plans/context-roadmap.md#c52-connectivity-refinements--needs-human-optional) Connectivity refinements · needs-human (optional)
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/f828c2bc191ae2ff8df26b2adca9e0546d980943/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [MC0.2](https://github.com/Reid-Engineered/omnia/blob/f828c2bc191ae2ff8df26b2adca9e0546d980943/docs/plans/mcu-roadmap.md#mc02-compare-avr-implementations-and-review-the-scope--needs-human--hf1) Compare AVR implementations and review the scope · needs-human → HF1
 
 ## In progress
 
@@ -55,8 +56,8 @@ See [Ready to start](Ready-to-start).
 - **2026-12-17** (Application UI) U6.5 needs-human (UG17, UQ15, UB3, UINV2, G6, G17, INV13) — Implemented a minimal GPUI `window.rs` patch at `fcaf4f84a343c94057ec5d2322904f95cd96c39e` (dependency PR `Reid-Engineered/zed#1`), based …
 - **2026-12-17** (Simulation) S5.3 review fix (SD4, UQ14, UINV12) — Independent review of PR #367 (Claude Sonnet 5.5, a different model from the author) found that the XMM1 arrow handler ran in the router's capture phase, so …
 - **2026-12-17** (Simulation) S5.3 correction (UQ15, UG17, UB3, UINV2) — Corrected the prior keyboard-modality blocker: the owner's 2026-11-23 UQ15 answer already permits at most one GPUI modality paint per mouse/keyboard switch, …
+- **2026-12-17** (Circuit context) C5.2 needs-human — Implemented both `context-plan.md` §11.1 connectivity refinements (`CQ7`, `CB1`, `CB9`, `CD2`, `D2`, `INV10`, `CINV6`, `CINV12`, `HC2`) in `crates/omnia-doc/src/connectivity.rs`: …
 - **2026-12-16** (Canvas) T8.1 done — Kept part designators, values (including `PowerRail` pills), and dragged net labels visible once inside `OverlayView` during move/drag, follow, and clipboard paste previews via …
 - **2026-12-16** (Simulation) S5.3 blocked (SD4, SD10, UK10, UQ14, UG16, UINV1, UINV11, UB3; GPUI keyboard-modality refresh, Windows visual review pending) — Implemented PR #322's floating XMM1 field meter in `multimeter.rs`: 160 …
-- **2026-12-16** (Simulation) S5.2 done (SD4, SD8, SD10, SK12, SINV1–SINV3, SINV7, SINV8, SINV12, ERC005) — Implemented Part 1 of Omnia 5 Item 9 (simulation backend for schematic probes): added …
 
 All entries: [Log](Log).
