@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/94aeab4f7d58465abb1b4f5d6e4947553c01f0ff/ROADMAP.md) for
-product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/94aeab4f7d58465abb1b4f5d6e4947553c01f0ff/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/4739a37a061785ab8dbe2ec0c0f249490c8e5946/ROADMAP.md) for
+product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/4739a37a061785ab8dbe2ec0c0f249490c8e5946/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -32,12 +32,12 @@ None.
 
 ## Needs human
 
-- [U6.5](https://github.com/Reid-Engineered/omnia/blob/94aeab4f7d58465abb1b4f5d6e4947553c01f0ff/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
-- [S5.3](https://github.com/Reid-Engineered/omnia/blob/94aeab4f7d58465abb1b4f5d6e4947553c01f0ff/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
-- [C3.3](https://github.com/Reid-Engineered/omnia/blob/94aeab4f7d58465abb1b4f5d6e4947553c01f0ff/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
-- [C5.2](https://github.com/Reid-Engineered/omnia/blob/94aeab4f7d58465abb1b4f5d6e4947553c01f0ff/docs/plans/context-roadmap.md#c52-connectivity-refinements--needs-human-optional) Connectivity refinements · needs-human (optional)
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/94aeab4f7d58465abb1b4f5d6e4947553c01f0ff/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
-- [MC0.2](https://github.com/Reid-Engineered/omnia/blob/94aeab4f7d58465abb1b4f5d6e4947553c01f0ff/docs/plans/mcu-roadmap.md#mc02-compare-avr-implementations-and-review-the-scope--needs-human--hf1) Compare AVR implementations and review the scope · needs-human → HF1
+- [U6.5](https://github.com/Reid-Engineered/omnia/blob/4739a37a061785ab8dbe2ec0c0f249490c8e5946/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
+- [S5.3](https://github.com/Reid-Engineered/omnia/blob/4739a37a061785ab8dbe2ec0c0f249490c8e5946/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
+- [C3.3](https://github.com/Reid-Engineered/omnia/blob/4739a37a061785ab8dbe2ec0c0f249490c8e5946/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
+- [C5.2](https://github.com/Reid-Engineered/omnia/blob/4739a37a061785ab8dbe2ec0c0f249490c8e5946/docs/plans/context-roadmap.md#c52-connectivity-refinements--needs-human-optional) Connectivity refinements · needs-human (optional)
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/4739a37a061785ab8dbe2ec0c0f249490c8e5946/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [MC0.2](https://github.com/Reid-Engineered/omnia/blob/4739a37a061785ab8dbe2ec0c0f249490c8e5946/docs/plans/mcu-roadmap.md#mc02-compare-avr-implementations-and-review-the-scope--needs-human--hf1) Compare AVR implementations and review the scope · needs-human → HF1
 
 ## In progress
 
@@ -49,6 +49,9 @@ See [Ready to start](Ready-to-start).
 
 ## Latest log entries
 
+- **2026-12-18** (Application UI) U4.6 pre-merge review — Updated from current main, retaining both roadmap histories. Independent review by Claude Sonnet 5.5 of head de94632a reported no correctness blocker and accepted merge with …
+- **2026-12-18** (Application UI) U4.6 recent-preview follow-up — Refresh legacy box-only or absent recent summaries from the saved files on the background executor when Home refreshes; retain the cached fallback on read/parse …
+- **2026-12-18** (Application UI) U4.6 fix needs-human — Owner requested actual circuit artwork in Home cards. Preserve the 2,000-primitive cap and legacy box-summary decoding; retain symbol placement and orientation and paint …
 - **2026-12-18** (Application UI) U7.1 merge authorization (UQ28) — Owner explicitly approved overriding the post-`0.1.0` hold for PR #379 and merging PRs #379 and #380 once CI is green. Recorded the scoped answer in ui-plan.md UQ28; …
 - **2026-12-18** (Application UI) U7.1 review fixes — Independent review (PR #379). Fixed: leaving the Inspector tab (`ToolboxPanel::set_tab`) and closing the Toolbox (`Workspace::toggle_panel`) previously called …
 - **2026-12-17** (Canvas) T8.2 done (D5, K9, K14, INV6, INV7, INV11, B10; ui-plan UD22, UK15) — Added `LayerVisibility` (lib.rs; five public flags, `ALL` = `Default`) and …
@@ -56,8 +59,5 @@ See [Ready to start](Ready-to-start).
 - **2026-12-17** (Canvas) U6.5 needs-human (cross-roadmap GPUI upgrade; INV13, G6, G17, UQ15) — Candidate GPUI pin is the minimal `window.rs` input-modality dependency patch `fcaf4f84a343c94057ec5d2322904f95cd96c39e` on the …
 - **2026-12-17** (Application UI) U7.1 done (UD22, UK15, UINV12, UINV15, UINV16, UB3, UB5, UQ14, UQ25, UQ26) — `panels/toolbox.rs` adds `ToolboxPanel`, the Toolbox `StubPanel`'s content: the "Toolbox" header with the live …
 - **2026-12-17** (Application UI) plan (UD22, UK15, UINV15, UINV16, UQ22–UQ28, UH5) — Roadmap entries for the Design Toolbox, direction A · Three tabs (owner, 2026-12-17; `docs/design-toolbox-plan.md`, PR #373). ui-plan.md gains UD22 …
-- **2026-12-17** (Application UI) U6.5 needs-human (canvas §10) — The owner approved merging PR #368 with the Orion performance comparison and the Windows visual validation deferred, conditional on green CI and an independent review. …
-- **2026-12-17** (Application UI) U6.5 needs-human (UG17, UQ15, UB3, UINV2, G6, G17, INV13) — Implemented a minimal GPUI `window.rs` patch at `fcaf4f84a343c94057ec5d2322904f95cd96c39e` (dependency PR `Reid-Engineered/zed#1`), based …
-- **2026-12-17** (Simulation) S5.3 review fix (SD4, UQ14, UINV12) — Independent review of PR #367 (Claude Sonnet 5.5, a different model from the author) found that the XMM1 arrow handler ran in the router's capture phase, so …
 
 All entries: [Log](Log).
