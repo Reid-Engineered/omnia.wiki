@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/a72e886874fddcf5dff7bc9bbe36a56642983f69/ROADMAP.md) for
-product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/a72e886874fddcf5dff7bc9bbe36a56642983f69/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/98d108a4d12775b975802aa2b8e6e655b853593e/ROADMAP.md) for
+product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/98d108a4d12775b975802aa2b8e6e655b853593e/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -32,12 +32,12 @@ None.
 
 ## Needs human
 
-- [U6.5](https://github.com/Reid-Engineered/omnia/blob/a72e886874fddcf5dff7bc9bbe36a56642983f69/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
-- [S5.3](https://github.com/Reid-Engineered/omnia/blob/a72e886874fddcf5dff7bc9bbe36a56642983f69/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
-- [C3.3](https://github.com/Reid-Engineered/omnia/blob/a72e886874fddcf5dff7bc9bbe36a56642983f69/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
-- [C5.2](https://github.com/Reid-Engineered/omnia/blob/a72e886874fddcf5dff7bc9bbe36a56642983f69/docs/plans/context-roadmap.md#c52-connectivity-refinements--needs-human-optional) Connectivity refinements · needs-human (optional)
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/a72e886874fddcf5dff7bc9bbe36a56642983f69/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
-- [MC0.2](https://github.com/Reid-Engineered/omnia/blob/a72e886874fddcf5dff7bc9bbe36a56642983f69/docs/plans/mcu-roadmap.md#mc02-compare-avr-implementations-and-review-the-scope--needs-human--hf1) Compare AVR implementations and review the scope · needs-human → HF1
+- [U6.5](https://github.com/Reid-Engineered/omnia/blob/98d108a4d12775b975802aa2b8e6e655b853593e/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
+- [S5.3](https://github.com/Reid-Engineered/omnia/blob/98d108a4d12775b975802aa2b8e6e655b853593e/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
+- [C3.3](https://github.com/Reid-Engineered/omnia/blob/98d108a4d12775b975802aa2b8e6e655b853593e/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
+- [C5.2](https://github.com/Reid-Engineered/omnia/blob/98d108a4d12775b975802aa2b8e6e655b853593e/docs/plans/context-roadmap.md#c52-connectivity-refinements--needs-human-optional) Connectivity refinements · needs-human (optional)
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/98d108a4d12775b975802aa2b8e6e655b853593e/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [MC0.2](https://github.com/Reid-Engineered/omnia/blob/98d108a4d12775b975802aa2b8e6e655b853593e/docs/plans/mcu-roadmap.md#mc02-compare-avr-implementations-and-review-the-scope--needs-human--hf1) Compare AVR implementations and review the scope · needs-human → HF1
 
 ## In progress
 
