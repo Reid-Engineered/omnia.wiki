@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/610cb5442e89d4c13910ede7232cff15c480f4ef/ROADMAP.md) for
-product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/610cb5442e89d4c13910ede7232cff15c480f4ef/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/9c6cfc49d98deb41f77c277ed6271b6daca84d2f/ROADMAP.md) for
+product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/9c6cfc49d98deb41f77c277ed6271b6daca84d2f/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -18,10 +18,10 @@ for how work runs.
 | [Application UI](Application-UI-roadmap) | 92% | 50 | 0 | 3 | 0 | 1 | Milestone U5: integration and final report |
 | [Simulation](Simulation-roadmap) | 96% | 25 | 0 | 0 | 0 | 1 | Milestone S5: multimeter measurement modes & instrument UX |
 | [Parts](Parts-roadmap) | 100% | 14 | 0 | 0 | 0 | 0 | all done |
-| [Circuit context](Circuit-context-roadmap) | 80% | 20 | 0 | 3 | 0 | 2 | Milestone C2: agent surface |
+| [Circuit context](Circuit-context-roadmap) | 80% | 20 | 0 | 2 | 0 | 3 | Milestone C2: agent surface |
 | [Plugins](Plugin-roadmap) | 33% | 8 | 0 | 15 | 0 | 1 | Milestone E0: plan, decisions and spikes |
 | [MCU support](MCU-roadmap) | 13% | 2 | 0 | 13 | 0 | 0 | Milestone MC1 — Place and connect the part |
-| **All** | **85%** | 222 | 0 | 34 | 0 | 5 | |
+| **All** | **85%** | 222 | 0 | 33 | 0 | 6 | |
 
 % done is done tasks over all tasks with a status, rounded down; replaced tasks are
 left out.
@@ -32,17 +32,18 @@ None.
 
 ## Needs human
 
-- [U6.5](https://github.com/Reid-Engineered/omnia/blob/610cb5442e89d4c13910ede7232cff15c480f4ef/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
-- [S5.3](https://github.com/Reid-Engineered/omnia/blob/610cb5442e89d4c13910ede7232cff15c480f4ef/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
-- [C3.3](https://github.com/Reid-Engineered/omnia/blob/610cb5442e89d4c13910ede7232cff15c480f4ef/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
-- [C5.2](https://github.com/Reid-Engineered/omnia/blob/610cb5442e89d4c13910ede7232cff15c480f4ef/docs/plans/context-roadmap.md#c52-connectivity-refinements--needs-human-optional) Connectivity refinements · needs-human (optional)
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/610cb5442e89d4c13910ede7232cff15c480f4ef/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [U6.5](https://github.com/Reid-Engineered/omnia/blob/9c6cfc49d98deb41f77c277ed6271b6daca84d2f/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
+- [S5.3](https://github.com/Reid-Engineered/omnia/blob/9c6cfc49d98deb41f77c277ed6271b6daca84d2f/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
+- [C2.5](https://github.com/Reid-Engineered/omnia/blob/9c6cfc49d98deb41f77c277ed6271b6daca84d2f/docs/plans/context-roadmap.md#c25-gate-milestone-c2--needs-human--hc3) Gate: milestone C2 · needs-human → HC3
+- [C3.3](https://github.com/Reid-Engineered/omnia/blob/9c6cfc49d98deb41f77c277ed6271b6daca84d2f/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
+- [C5.2](https://github.com/Reid-Engineered/omnia/blob/9c6cfc49d98deb41f77c277ed6271b6daca84d2f/docs/plans/context-roadmap.md#c52-connectivity-refinements--needs-human-optional) Connectivity refinements · needs-human (optional)
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/9c6cfc49d98deb41f77c277ed6271b6daca84d2f/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
 None.
 
-## Ready to start (7)
+## Ready to start (6)
 
 See [Ready to start](Ready-to-start).
 
@@ -53,10 +54,10 @@ See [Ready to start](Ready-to-start).
 - **2026-12-18** (Application UI) U4.6 fix needs-human — Owner requested actual circuit artwork in Home cards. Preserve the 2,000-primitive cap and legacy box-summary decoding; retain symbol placement and orientation and paint …
 - **2026-12-18** (Application UI) U7.1 merge authorization (UQ28) — Owner explicitly approved overriding the post-`0.1.0` hold for PR #379 and merging PRs #379 and #380 once CI is green. Recorded the scoped answer in ui-plan.md UQ28; …
 - **2026-12-18** (Application UI) U7.1 review fixes — Independent review (PR #379). Fixed: leaving the Inspector tab (`ToolboxPanel::set_tab`) and closing the Toolbox (`Workspace::toggle_panel`) previously called …
+- **2026-12-18** (Circuit context) C2.5 needs-human — Prepared the `HC3` owner run sheet in `docs/measurements/C2.5.md` and added the `## Circuit context` section with evidence tiers to `docs/agent/omnia-agent.md` (`C2.5`, `HC3`, …
 - **2026-12-18** (MCU support) MC0.2 done (HF1 signed) — Owner recorded HF1 decision: use `avr-emulator =0.1.2` (BSD-3-Clause, no dependencies) as the CPU with an Omnia-owned ATmega328P device layer in `omnia-mcu` inside the MCD3 …
 - **2026-12-17** (Canvas) T8.2 done (D5, K9, K14, INV6, INV7, INV11, B10; ui-plan UD22, UK15) — Added `LayerVisibility` (lib.rs; five public flags, `ALL` = `Default`) and …
 - **2026-12-17** (Canvas) T8.2 plan — Added T8.2 (layer visibility) for the Design Toolbox (`docs/design-toolbox-plan.md`, owner's direction A, 2026-12-17). canvas-plan.md D5 gains the layer-visibility rules, K9 and K14 say …
 - **2026-12-17** (Canvas) U6.5 needs-human (cross-roadmap GPUI upgrade; INV13, G6, G17, UQ15) — Candidate GPUI pin is the minimal `window.rs` input-modality dependency patch `fcaf4f84a343c94057ec5d2322904f95cd96c39e` on the …
-- **2026-12-17** (Application UI) U7.1 done (UD22, UK15, UINV12, UINV15, UINV16, UB3, UB5, UQ14, UQ25, UQ26) — `panels/toolbox.rs` adds `ToolboxPanel`, the Toolbox `StubPanel`'s content: the "Toolbox" header with the live …
 
 All entries: [Log](Log).
