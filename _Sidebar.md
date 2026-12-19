@@ -11,6 +11,7 @@
 - [Circuit context](Circuit-context-roadmap)
 - [Plugins](Plugin-roadmap)
 - [MCU support](MCU-roadmap)
+- [Electrical accuracy](Electrical-accuracy-roadmap)
 
 **Views**
 
