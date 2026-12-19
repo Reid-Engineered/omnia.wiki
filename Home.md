@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/952cf97f001855afeee05f72564c7a85eea144ca/ROADMAP.md) for
-product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/952cf97f001855afeee05f72564c7a85eea144ca/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/95eb80d1b108ee3686a1de320c717d7e5f587d77/ROADMAP.md) for
+product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/95eb80d1b108ee3686a1de320c717d7e5f587d77/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -32,13 +32,13 @@ None.
 
 ## Needs human
 
-- [U6.5](https://github.com/Reid-Engineered/omnia/blob/952cf97f001855afeee05f72564c7a85eea144ca/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
-- [S5.3](https://github.com/Reid-Engineered/omnia/blob/952cf97f001855afeee05f72564c7a85eea144ca/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
-- [C2.5](https://github.com/Reid-Engineered/omnia/blob/952cf97f001855afeee05f72564c7a85eea144ca/docs/plans/context-roadmap.md#c25-gate-milestone-c2--needs-human--hc3) Gate: milestone C2 · needs-human → HC3
-- [C3.3](https://github.com/Reid-Engineered/omnia/blob/952cf97f001855afeee05f72564c7a85eea144ca/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
-- [C4.4](https://github.com/Reid-Engineered/omnia/blob/952cf97f001855afeee05f72564c7a85eea144ca/docs/plans/context-roadmap.md#c44-gate-milestone-c4--needs-human--hc5) Gate: milestone C4 · needs-human → HC5
-- [C5.2](https://github.com/Reid-Engineered/omnia/blob/952cf97f001855afeee05f72564c7a85eea144ca/docs/plans/context-roadmap.md#c52-connectivity-refinements--needs-human-optional) Connectivity refinements · needs-human (optional)
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/952cf97f001855afeee05f72564c7a85eea144ca/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [U6.5](https://github.com/Reid-Engineered/omnia/blob/95eb80d1b108ee3686a1de320c717d7e5f587d77/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
+- [S5.3](https://github.com/Reid-Engineered/omnia/blob/95eb80d1b108ee3686a1de320c717d7e5f587d77/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
+- [C2.5](https://github.com/Reid-Engineered/omnia/blob/95eb80d1b108ee3686a1de320c717d7e5f587d77/docs/plans/context-roadmap.md#c25-gate-milestone-c2--needs-human--hc3) Gate: milestone C2 · needs-human → HC3
+- [C3.3](https://github.com/Reid-Engineered/omnia/blob/95eb80d1b108ee3686a1de320c717d7e5f587d77/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
+- [C4.4](https://github.com/Reid-Engineered/omnia/blob/95eb80d1b108ee3686a1de320c717d7e5f587d77/docs/plans/context-roadmap.md#c44-gate-milestone-c4--needs-human--hc5) Gate: milestone C4 · needs-human → HC5
+- [C5.2](https://github.com/Reid-Engineered/omnia/blob/95eb80d1b108ee3686a1de320c717d7e5f587d77/docs/plans/context-roadmap.md#c52-connectivity-refinements--needs-human-optional) Connectivity refinements · needs-human (optional)
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/95eb80d1b108ee3686a1de320c717d7e5f587d77/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
@@ -55,10 +55,10 @@ See [Ready to start](Ready-to-start).
 - **2026-12-18** (Application UI) U4.6 fix needs-human — Owner requested actual circuit artwork in Home cards. Preserve the 2,000-primitive cap and legacy box-summary decoding; retain symbol placement and orientation and paint …
 - **2026-12-18** (Application UI) U7.1 merge authorization (UQ28) — Owner explicitly approved overriding the post-`0.1.0` hold for PR #379 and merging PRs #379 and #380 once CI is green. Recorded the scoped answer in ui-plan.md UQ28; …
 - **2026-12-18** (Application UI) U7.1 review fixes — Independent review (PR #379). Fixed: leaving the Inspector tab (`ToolboxPanel::set_tab`) and closing the Toolbox (`Workspace::toggle_panel`) previously called …
+- **2026-12-18** (Circuit context) C5.2 needs-human — Recorded the Orion paired reference campaign at clean `main` `98d108a4` vs pre-C5.2 `main` `7af19c31` (`docs/measurements/C5.2/orion-2026-12-18/`, same Orion …
+- **2026-12-18** (Circuit context) C3.3 needs-human — Recorded the Orion reference campaign at clean `main` `98d108a4` (`docs/measurements/C3.3/orion-2026-12-18/`, Intel Core i5-7300U, Arch Linux 7.2.7-arch1-1, AC Mains, `performance` …
 - **2026-12-18** (Circuit context) C4.4 needs-human — Prepared the one-command Orion reference campaign for `HC5` (`bash docs/measurements/C4.4/run.sh`), archive validator/summarizer (`docs/measurements/C4.4/summarize.py`), and …
 - **2026-12-18** (Circuit context) C2.5 needs-human — Prepared the `HC3` owner run sheet in `docs/measurements/C2.5.md` and added the `## Circuit context` section with evidence tiers to `docs/agent/omnia-agent.md` (`C2.5`, `HC3`, …
 - **2026-12-18** (MCU support) MC0.2 done (HF1 signed) — Owner recorded HF1 decision: use `avr-emulator =0.1.2` (BSD-3-Clause, no dependencies) as the CPU with an Omnia-owned ATmega328P device layer in `omnia-mcu` inside the MCD3 …
-- **2026-12-17** (Canvas) T8.2 done (D5, K9, K14, INV6, INV7, INV11, B10; ui-plan UD22, UK15) — Added `LayerVisibility` (lib.rs; five public flags, `ALL` = `Default`) and …
-- **2026-12-17** (Canvas) T8.2 plan — Added T8.2 (layer visibility) for the Design Toolbox (`docs/design-toolbox-plan.md`, owner's direction A, 2026-12-17). canvas-plan.md D5 gains the layer-visibility rules, K9 and K14 say …
 
 All entries: [Log](Log).
