@@ -1,8 +1,8 @@
 # Omnia
 
 A status view of the plans and roadmaps, generated from `main`. The files in the
-repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/87360cbb451a3f97e8759a79eba6daaf42771df9/ROADMAP.md) for
-product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/87360cbb451a3f97e8759a79eba6daaf42771df9/AGENTS.md)
+repository are the source of truth: [ROADMAP.md](https://github.com/Reid-Engineered/omnia/blob/059708a6b6cb5d1a56a2af72ada9e0ca21e01fbb/ROADMAP.md) for
+product stages and the `docs/plans/*-roadmap.md` files for tasks. See [AGENTS.md](https://github.com/Reid-Engineered/omnia/blob/059708a6b6cb5d1a56a2af72ada9e0ca21e01fbb/AGENTS.md)
 for how work runs.
 
 > **Do not edit this wiki.** Every page is rebuilt on each push to `main` and hand
@@ -33,13 +33,13 @@ None.
 
 ## Needs human
 
-- [U6.5](https://github.com/Reid-Engineered/omnia/blob/87360cbb451a3f97e8759a79eba6daaf42771df9/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
-- [S5.3](https://github.com/Reid-Engineered/omnia/blob/87360cbb451a3f97e8759a79eba6daaf42771df9/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
-- [C2.5](https://github.com/Reid-Engineered/omnia/blob/87360cbb451a3f97e8759a79eba6daaf42771df9/docs/plans/context-roadmap.md#c25-gate-milestone-c2--needs-human--hc3) Gate: milestone C2 · needs-human → HC3
-- [C3.3](https://github.com/Reid-Engineered/omnia/blob/87360cbb451a3f97e8759a79eba6daaf42771df9/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
-- [C4.4](https://github.com/Reid-Engineered/omnia/blob/87360cbb451a3f97e8759a79eba6daaf42771df9/docs/plans/context-roadmap.md#c44-gate-milestone-c4--needs-human--hc5) Gate: milestone C4 · needs-human → HC5
-- [C5.2](https://github.com/Reid-Engineered/omnia/blob/87360cbb451a3f97e8759a79eba6daaf42771df9/docs/plans/context-roadmap.md#c52-connectivity-refinements--needs-human-optional) Connectivity refinements · needs-human (optional)
-- [E0.4](https://github.com/Reid-Engineered/omnia/blob/87360cbb451a3f97e8759a79eba6daaf42771df9/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
+- [U6.5](https://github.com/Reid-Engineered/omnia/blob/059708a6b6cb5d1a56a2af72ada9e0ca21e01fbb/docs/plans/ui-roadmap.md#u65-gpui-input-modality-invalidation--needs-human-canvas-10-oriongolden-upgrade-gate) GPUI input-modality invalidation · needs-human (canvas §10 Orion/golden upgrade gate)
+- [S5.3](https://github.com/Reid-Engineered/omnia/blob/059708a6b6cb5d1a56a2af72ada9e0ca21e01fbb/docs/plans/sim-roadmap.md#s53-figcraft-field-meter-controls--needs-human-windows-visual-review-pending) FigCraft field meter controls · needs-human (Windows visual review pending)
+- [C2.5](https://github.com/Reid-Engineered/omnia/blob/059708a6b6cb5d1a56a2af72ada9e0ca21e01fbb/docs/plans/context-roadmap.md#c25-gate-milestone-c2--needs-human--hc3) Gate: milestone C2 · needs-human → HC3
+- [C3.3](https://github.com/Reid-Engineered/omnia/blob/059708a6b6cb5d1a56a2af72ada9e0ca21e01fbb/docs/plans/context-roadmap.md#c33-gate-milestone-c3--needs-human--hc4) Gate: milestone C3 · needs-human → HC4
+- [C4.4](https://github.com/Reid-Engineered/omnia/blob/059708a6b6cb5d1a56a2af72ada9e0ca21e01fbb/docs/plans/context-roadmap.md#c44-gate-milestone-c4--needs-human--hc5) Gate: milestone C4 · needs-human → HC5
+- [C5.2](https://github.com/Reid-Engineered/omnia/blob/059708a6b6cb5d1a56a2af72ada9e0ca21e01fbb/docs/plans/context-roadmap.md#c52-connectivity-refinements--needs-human-optional) Connectivity refinements · needs-human (optional)
+- [E0.4](https://github.com/Reid-Engineered/omnia/blob/059708a6b6cb5d1a56a2af72ada9e0ca21e01fbb/docs/plans/plugin-roadmap.md#e04-spike-es2-gpui-level-2-shared-memory-ring-vs-native-probe-on-wayland-and-windows--needs-human) Spike ES2: GPUI Level 2 shared-memory ring vs native probe on Wayland and Windows · needs-human
 
 ## In progress
 
